@@ -1,0 +1,1032 @@
+[
+  {
+    "id": "P01",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Peumo",
+    "scientific": "Cryptocarya alba",
+    "guild": "Árbol",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P02",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Quillay",
+    "scientific": "Quillaja saponaria",
+    "guild": "Árbol",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P03",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Boldo",
+    "scientific": "Peumus boldus",
+    "guild": "Árbol",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P04",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Litre",
+    "scientific": "Lithraea caustica",
+    "guild": "Árbol",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P05",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Espino",
+    "scientific": "Vachellia caven",
+    "guild": "Árbol",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P06",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Maitén",
+    "scientific": "Maytenus boaria",
+    "guild": "Árbol",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P07",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Belloto del norte",
+    "scientific": "Beilschmiedia miersii",
+    "guild": "Árbol",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P08",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Molle",
+    "scientific": "Schinus latifolius",
+    "guild": "Árbol",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P09",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Huingán",
+    "scientific": "Schinus polygamus",
+    "guild": "Arbusto",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P10",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Colliguay",
+    "scientific": "Colliguaja odorifera",
+    "guild": "Arbusto",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P11",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Romerillo",
+    "scientific": "Baccharis linearis",
+    "guild": "Arbusto",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P12",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Palqui",
+    "scientific": "Cestrum parqui",
+    "guild": "Arbusto",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P13",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Mitique",
+    "scientific": "Podanthus mitiqui",
+    "guild": "Arbusto",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P14",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Corontillo",
+    "scientific": "Escallonia pulverulenta",
+    "guild": "Arbusto",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P15",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Guayacán",
+    "scientific": "Porlieria chilensis",
+    "guild": "Árbol o arbusto",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P16",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Chagual",
+    "scientific": "Puya chilensis",
+    "guild": "Herbácea perenne",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P17",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Quisco",
+    "scientific": "Echinopsis chiloensis",
+    "guild": "Cactácea",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P18",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Añañuca",
+    "scientific": "Rhodophiala advena",
+    "guild": "Herbácea",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P19",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Flor del gallo",
+    "scientific": "Alstroemeria ligtu",
+    "guild": "Herbácea",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "P20",
+    "group": "Productores primarios",
+    "level": "Productor",
+    "name": "Ortiga caballuna",
+    "scientific": "Loasa tricolor",
+    "guild": "Herbácea",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CP01",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Degú",
+    "scientific": "Octodon degus",
+    "guild": "Herbívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CP02",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Cururo",
+    "scientific": "Spalacopus cyanus",
+    "guild": "Herbívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CP03",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Ratón chinchilla",
+    "scientific": "Abrocoma bennettii",
+    "guild": "Herbívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CP04",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Vizcacha",
+    "scientific": "Lagidium viscacia",
+    "guild": "Herbívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CP05",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Conejo europeo",
+    "scientific": "Oryctolagus cuniculus",
+    "guild": "Herbívoro exótico",
+    "validation": "Pendiente",
+    "exotic": true
+  },
+  {
+    "id": "CP06",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Liebre europea",
+    "scientific": "Lepus europaeus",
+    "guild": "Herbívoro exótico",
+    "validation": "Pendiente",
+    "exotic": true
+  },
+  {
+    "id": "CP07",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Tórtola",
+    "scientific": "Zenaida auriculata",
+    "guild": "Granívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CP08",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Tortolita cuyana",
+    "scientific": "Columbina picui",
+    "guild": "Granívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CP09",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Jilguero",
+    "scientific": "Spinus barbatus",
+    "guild": "Granívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CP10",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Chirihue",
+    "scientific": "Sicalis luteola",
+    "guild": "Granívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CP11",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Picaflor chico",
+    "scientific": "Sephanoides sephaniodes",
+    "guild": "Nectarívoro-insectívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CP12",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Picaflor gigante",
+    "scientific": "Patagona gigas",
+    "guild": "Nectarívoro-insectívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CP13",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Abejorro colorado",
+    "scientific": "Bombus dahlbomii",
+    "guild": "Nectarívoro-polinívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CP14",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Abeja de la miel",
+    "scientific": "Apis mellifera",
+    "guild": "Nectarívoro-polinívoro exótico",
+    "validation": "Pendiente",
+    "exotic": true
+  },
+  {
+    "id": "CP15",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Mariposa del chagual",
+    "scientific": "Castnia eudesmia",
+    "guild": "Fitófago en fase larvaria",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CP16",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Mariposa blanca de la col",
+    "scientific": "Pieris brassicae",
+    "guild": "Fitófago exótico en fase larvaria",
+    "validation": "Pendiente",
+    "exotic": true
+  },
+  {
+    "id": "CP17",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Langosta chilena",
+    "scientific": "Schistocerca cancellata",
+    "guild": "Herbívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CP18",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Burrito de la vid",
+    "scientific": "Naupactus xanthographus",
+    "guild": "Fitófago",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CP19",
+    "group": "Consumidores primarios",
+    "level": "Primario",
+    "name": "Cabrito del maitén",
+    "scientific": "Aegorhinus superciliosus",
+    "guild": "Fitófago",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS01",
+    "group": "Consumidores secundarios",
+    "level": "Primario-secundario",
+    "name": "Ratón oliváceo",
+    "scientific": "Abrothrix olivacea",
+    "guild": "Omnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS02",
+    "group": "Consumidores secundarios",
+    "level": "Primario-secundario",
+    "name": "Ratón de pelo largo",
+    "scientific": "Abrothrix longipilis",
+    "guild": "Omnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS03",
+    "group": "Consumidores secundarios",
+    "level": "Primario-secundario",
+    "name": "Ratón colilargo",
+    "scientific": "Oligoryzomys longicaudatus",
+    "guild": "Omnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS04",
+    "group": "Consumidores secundarios",
+    "level": "Primario-secundario",
+    "name": "Ratón orejudo de Darwin",
+    "scientific": "Phyllotis darwini",
+    "guild": "Omnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS05",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Yaca",
+    "scientific": "Thylamys elegans",
+    "guild": "Insectívoro-omnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS06",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Lagartija esbelta",
+    "scientific": "Liolaemus tenuis",
+    "guild": "Insectívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS07",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Lagartija lemniscata",
+    "scientific": "Liolaemus lemniscatus",
+    "guild": "Insectívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS08",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Lagartija de Schröder",
+    "scientific": "Liolaemus schroederi",
+    "guild": "Insectívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS09",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Lagartija negroverdosa",
+    "scientific": "Liolaemus nigroviridis",
+    "guild": "Insectívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS10",
+    "group": "Consumidores secundarios",
+    "level": "Primario-secundario",
+    "name": "Lagarto nítido",
+    "scientific": "Liolaemus nitidus",
+    "guild": "Omnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS11",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Sapito de cuatro ojos",
+    "scientific": "Pleurodema thaul",
+    "guild": "Insectívoro en fase adulta",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS12",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Sapo de rulo",
+    "scientific": "Rhinella arunco",
+    "guild": "Insectívoro en fase adulta",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS13",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Sapo de cuatro ojos grande",
+    "scientific": "Pleurodema bufoninum",
+    "guild": "Insectívoro en fase adulta",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS14",
+    "group": "Consumidores secundarios",
+    "level": "Primario-secundario",
+    "name": "Tenca",
+    "scientific": "Mimus thenca",
+    "guild": "Omnívoro-frugívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS15",
+    "group": "Consumidores secundarios",
+    "level": "Primario-secundario",
+    "name": "Zorzal",
+    "scientific": "Turdus falcklandii",
+    "guild": "Omnívoro-frugívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS16",
+    "group": "Consumidores secundarios",
+    "level": "Primario-secundario",
+    "name": "Diuca",
+    "scientific": "Diuca diuca",
+    "guild": "Granívoro-insectívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS17",
+    "group": "Consumidores secundarios",
+    "level": "Primario-secundario",
+    "name": "Chincol",
+    "scientific": "Zonotrichia capensis",
+    "guild": "Granívoro-insectívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS18",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Chercán",
+    "scientific": "Troglodytes aedon",
+    "guild": "Insectívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS19",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Tijeral",
+    "scientific": "Leptasthenura aegithaloides",
+    "guild": "Insectívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS20",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Cachudito",
+    "scientific": "Anairetes parulus",
+    "guild": "Insectívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS21",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Turca",
+    "scientific": "Pteroptochos megapodius",
+    "guild": "Insectívoro-omnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS22",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Tapaculo",
+    "scientific": "Scelorchilus albicollis",
+    "guild": "Insectívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS23",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Canastero",
+    "scientific": "Pseudasthenes humicola",
+    "guild": "Insectívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS24",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Mero",
+    "scientific": "Agriornis lividus",
+    "guild": "Insectívoro-carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS25",
+    "group": "Consumidores secundarios",
+    "level": "Primario-secundario",
+    "name": "Loica",
+    "scientific": "Leistes loyca",
+    "guild": "Omnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS26",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Araña pollito",
+    "scientific": "Grammostola rosea",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS27",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Araña del trigo",
+    "scientific": "Latrodectus thoracicus",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS28",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Alacrán",
+    "scientific": "Bothriurus coriaceus",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS29",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Mantis chilena",
+    "scientific": "Coptopteryx gayi",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CS30",
+    "group": "Consumidores secundarios",
+    "level": "Secundario",
+    "name": "Chinita de dos manchas",
+    "scientific": "Adalia bipunctata",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT01",
+    "group": "Consumidores terciarios",
+    "level": "Secundario-terciario",
+    "name": "Iguana chilena",
+    "scientific": "Callopistes maculatus",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT02",
+    "group": "Consumidores terciarios",
+    "level": "Secundario-terciario",
+    "name": "Culebra de cola larga",
+    "scientific": "Philodryas chamissonis",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT03",
+    "group": "Consumidores terciarios",
+    "level": "Secundario-terciario",
+    "name": "Culebra de cola corta",
+    "scientific": "Tachymenis chilensis",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT04",
+    "group": "Consumidores terciarios",
+    "level": "Secundario-terciario",
+    "name": "Pequén",
+    "scientific": "Athene cunicularia",
+    "guild": "Carnívoro-insectívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT05",
+    "group": "Consumidores terciarios",
+    "level": "Secundario-terciario",
+    "name": "Chuncho",
+    "scientific": "Glaucidium nanum",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT06",
+    "group": "Consumidores terciarios",
+    "level": "Secundario-terciario",
+    "name": "Tucúquere",
+    "scientific": "Bubo magellanicus",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT07",
+    "group": "Consumidores terciarios",
+    "level": "Secundario-terciario",
+    "name": "Lechuza blanca",
+    "scientific": "Tyto furcata",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT08",
+    "group": "Consumidores terciarios",
+    "level": "Secundario-terciario",
+    "name": "Cernícalo",
+    "scientific": "Falco sparverius",
+    "guild": "Carnívoro-insectívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT09",
+    "group": "Consumidores terciarios",
+    "level": "Secundario-terciario",
+    "name": "Aguilucho",
+    "scientific": "Geranoaetus polyosoma",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT10",
+    "group": "Consumidores terciarios",
+    "level": "Secundario-terciario",
+    "name": "Peuquito",
+    "scientific": "Accipiter chilensis",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT11",
+    "group": "Consumidores terciarios",
+    "level": "Secundario-terciario",
+    "name": "Tiuque",
+    "scientific": "Milvago chimango",
+    "guild": "Omnívoro-carroñero",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT12",
+    "group": "Consumidores terciarios",
+    "level": "Secundario-terciario",
+    "name": "Quique",
+    "scientific": "Galictis cuja",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT13",
+    "group": "Consumidores terciarios",
+    "level": "Secundario-terciario",
+    "name": "Güiña",
+    "scientific": "Leopardus guigna",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT14",
+    "group": "Consumidores terciarios",
+    "level": "Primario-terciario",
+    "name": "Zorro culpeo",
+    "scientific": "Lycalopex culpaeus",
+    "guild": "Omnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT15",
+    "group": "Consumidores terciarios",
+    "level": "Primario-terciario",
+    "name": "Zorro chilla",
+    "scientific": "Lycalopex griseus",
+    "guild": "Omnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT16",
+    "group": "Consumidores terciarios",
+    "level": "Secundario-terciario",
+    "name": "Gato colocolo",
+    "scientific": "Leopardus colocola",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CT17",
+    "group": "Consumidores terciarios",
+    "level": "Secundario-terciario",
+    "name": "Gato doméstico",
+    "scientific": "Felis catus",
+    "guild": "Carnívoro exótico",
+    "validation": "Pendiente",
+    "exotic": true
+  },
+  {
+    "id": "DS01",
+    "group": "Depredadores superiores",
+    "level": "Superior",
+    "name": "Puma",
+    "scientific": "Puma concolor",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "DS02",
+    "group": "Depredadores superiores",
+    "level": "Superior",
+    "name": "Águila mora",
+    "scientific": "Geranoaetus melanoleucus",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "DS03",
+    "group": "Depredadores superiores",
+    "level": "Superior",
+    "name": "Halcón peregrino",
+    "scientific": "Falco peregrinus",
+    "guild": "Carnívoro",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "DS04",
+    "group": "Depredadores superiores",
+    "level": "Superior",
+    "name": "Perro doméstico",
+    "scientific": "Canis lupus familiaris",
+    "guild": "Carnívoro-omnívoro exótico",
+    "validation": "Pendiente",
+    "exotic": true
+  },
+  {
+    "id": "CA01",
+    "group": "Carroñeros",
+    "level": "Variable",
+    "name": "Cóndor andino",
+    "scientific": "Vultur gryphus",
+    "guild": "Carroñero",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CA02",
+    "group": "Carroñeros",
+    "level": "Variable",
+    "name": "Jote de cabeza colorada",
+    "scientific": "Cathartes aura",
+    "guild": "Carroñero",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CA03",
+    "group": "Carroñeros",
+    "level": "Variable",
+    "name": "Jote de cabeza negra",
+    "scientific": "Coragyps atratus",
+    "guild": "Carroñero",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CA04",
+    "group": "Carroñeros",
+    "level": "Variable",
+    "name": "Traro",
+    "scientific": "Caracara plancus",
+    "guild": "Carnívoro-carroñero",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CA05",
+    "group": "Carroñeros",
+    "level": "Variable",
+    "name": "Escarabajo carroñero",
+    "scientific": "Oxelytrum lineatocolle",
+    "guild": "Necrófago",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "CA06",
+    "group": "Carroñeros",
+    "level": "Variable",
+    "name": "Mosca verde",
+    "scientific": "Lucilia sericata",
+    "guild": "Necrófago en fase larvaria",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "DD01",
+    "group": "Detritívoros y descomponedores",
+    "level": "Vía detrítica",
+    "name": "Chanchito de tierra",
+    "scientific": "Armadillidium vulgare",
+    "guild": "Detritívoro",
+    "validation": "Pendiente",
+    "exotic": true
+  },
+  {
+    "id": "DD02",
+    "group": "Detritívoros y descomponedores",
+    "level": "Vía detrítica",
+    "name": "Lombriz de tierra",
+    "scientific": "Lumbricus terrestris",
+    "guild": "Detritívoro",
+    "validation": "Pendiente",
+    "exotic": true
+  },
+  {
+    "id": "DD03",
+    "group": "Detritívoros y descomponedores",
+    "level": "Vía detrítica",
+    "name": "Tijereta europea",
+    "scientific": "Forficula auricularia",
+    "guild": "Omnívoro-detritívoro",
+    "validation": "Pendiente",
+    "exotic": true
+  },
+  {
+    "id": "DD04",
+    "group": "Detritívoros y descomponedores",
+    "level": "Vía detrítica",
+    "name": "Escarabajo de la madera",
+    "scientific": "Acanthinodera cumingii",
+    "guild": "Sapróxilico en fase larvaria",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "DD05",
+    "group": "Detritívoros y descomponedores",
+    "level": "Vía detrítica",
+    "name": "Cola de pavo",
+    "scientific": "Trametes versicolor",
+    "guild": "Descomponedor",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "DD06",
+    "group": "Detritívoros y descomponedores",
+    "level": "Vía detrítica",
+    "name": "Hongo ostra",
+    "scientific": "Pleurotus ostreatus",
+    "guild": "Descomponedor",
+    "validation": "Pendiente",
+    "exotic": false
+  },
+  {
+    "id": "DD07",
+    "group": "Detritívoros y descomponedores",
+    "level": "Vía detrítica",
+    "name": "Hongo de repisa",
+    "scientific": "Ganoderma australe",
+    "guild": "Descomponedor",
+    "validation": "Pendiente",
+    "exotic": false
+  }
+]
