@@ -1,0 +1,1 @@
+Actualización V2.2 con guanaco incluido por defecto. 104 especies y 347 vínculos candidatos si se utiliza el inventario V2.1 original. Conservar data/species.json y assets/logo.webp del repositorio. Subir los archivos del ZIP a la raíz. Guanaco independiente del ganado y exóticas; restaurar escenario lo reincorpora. Evidencia local pendiente.
