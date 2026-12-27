@@ -1,0 +1,1 @@
+Actualización incremental V2.3. Extraer y subir todos los archivos y carpetas a la raíz del repositorio existente. No borrar data/species.json: el inventario V2.2 publicado es necesario y no está incluido en el ZIP original disponible. Se conserva data/interactions.json de V2.2 con guanaco. El mapa es ilustrativo, no cartografía oficial. No se realizó prueba visual en navegador.
