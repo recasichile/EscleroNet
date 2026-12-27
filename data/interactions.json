@@ -1,1 +1,4014 @@
-[["P02", "CP01"], ["P05", "CP01"], ["P05", "CS01"], ["P03", "CS01"], ["P02", "CP14"], ["P16", "CP15"], ["P05", "CP05"], ["P11", "CP05"], ["CP01", "CT14"], ["CP01", "DS01"], ["CP01", "DS02"], ["CS01", "CT14"], ["CS01", "CT02"], ["CS01", "DS02"], ["CS06", "CT02"], ["CS06", "DS02"], ["CS05", "CT14"], ["CP05", "DS01"], ["CP05", "CT14"], ["CP05", "DS02"], ["CS01", "CT07"], ["CS01", "CT17"]]
+[
+  {
+    "source": "CARRION",
+    "target": "CA01",
+    "type": "Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0001",
+      "IT0023",
+      "IT0038",
+      "IT0250"
+    ],
+    "id": "NET0001"
+  },
+  {
+    "source": "CARRION",
+    "target": "CA02",
+    "type": "Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0002",
+      "IT0024",
+      "IT0039",
+      "IT0251"
+    ],
+    "id": "NET0002"
+  },
+  {
+    "source": "CARRION",
+    "target": "CA03",
+    "type": "Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0003",
+      "IT0025",
+      "IT0040",
+      "IT0252"
+    ],
+    "id": "NET0003"
+  },
+  {
+    "source": "CARRION",
+    "target": "CA04",
+    "type": "Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0004",
+      "IT0041",
+      "IT0253"
+    ],
+    "id": "NET0004"
+  },
+  {
+    "source": "CARRION",
+    "target": "CA05",
+    "type": "Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0005",
+      "IT0027",
+      "IT0042",
+      "IT0254"
+    ],
+    "id": "NET0005"
+  },
+  {
+    "source": "CARRION",
+    "target": "CA06",
+    "type": "Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0006",
+      "IT0028",
+      "IT0043",
+      "IT0255"
+    ],
+    "id": "NET0006"
+  },
+  {
+    "source": "CP01",
+    "target": "CT06",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0007"
+    ],
+    "id": "NET0007"
+  },
+  {
+    "source": "CP01",
+    "target": "CT07",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0008"
+    ],
+    "id": "NET0008"
+  },
+  {
+    "source": "CP01",
+    "target": "CT09",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0009"
+    ],
+    "id": "NET0009"
+  },
+  {
+    "source": "CP01",
+    "target": "CT12",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0010"
+    ],
+    "id": "NET0010"
+  },
+  {
+    "source": "CP01",
+    "target": "CT14",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0011"
+    ],
+    "id": "NET0011"
+  },
+  {
+    "source": "CP01",
+    "target": "CT15",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0012"
+    ],
+    "id": "NET0012"
+  },
+  {
+    "source": "CP01",
+    "target": "CT16",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0013"
+    ],
+    "id": "NET0013"
+  },
+  {
+    "source": "CP01",
+    "target": "DS01",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0014"
+    ],
+    "id": "NET0014"
+  },
+  {
+    "source": "CP01",
+    "target": "DS02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0015"
+    ],
+    "id": "NET0015"
+  },
+  {
+    "source": "CP01",
+    "target": "DS04",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0016"
+    ],
+    "id": "NET0016"
+  },
+  {
+    "source": "CP03",
+    "target": "CT14",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0018"
+    ],
+    "id": "NET0017"
+  },
+  {
+    "source": "CP03",
+    "target": "CT16",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0019"
+    ],
+    "id": "NET0018"
+  },
+  {
+    "source": "CP03",
+    "target": "DS02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0020"
+    ],
+    "id": "NET0019"
+  },
+  {
+    "source": "CP05",
+    "target": "CA04",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0026"
+    ],
+    "id": "NET0020"
+  },
+  {
+    "source": "CP05",
+    "target": "CT06",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0029"
+    ],
+    "id": "NET0021"
+  },
+  {
+    "source": "CP05",
+    "target": "CT09",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0030"
+    ],
+    "id": "NET0022"
+  },
+  {
+    "source": "CP05",
+    "target": "CT12",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0031"
+    ],
+    "id": "NET0023"
+  },
+  {
+    "source": "CP05",
+    "target": "CT14",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0032"
+    ],
+    "id": "NET0024"
+  },
+  {
+    "source": "CP05",
+    "target": "CT15",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0033"
+    ],
+    "id": "NET0025"
+  },
+  {
+    "source": "CP05",
+    "target": "CT16",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0034"
+    ],
+    "id": "NET0026"
+  },
+  {
+    "source": "CP05",
+    "target": "DS01",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0035"
+    ],
+    "id": "NET0027"
+  },
+  {
+    "source": "CP05",
+    "target": "DS02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0036"
+    ],
+    "id": "NET0028"
+  },
+  {
+    "source": "CP05",
+    "target": "DS04",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0037"
+    ],
+    "id": "NET0029"
+  },
+  {
+    "source": "CP06",
+    "target": "CT14",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0044"
+    ],
+    "id": "NET0030"
+  },
+  {
+    "source": "CP06",
+    "target": "CT15",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0045"
+    ],
+    "id": "NET0031"
+  },
+  {
+    "source": "CP06",
+    "target": "DS01",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0046"
+    ],
+    "id": "NET0032"
+  },
+  {
+    "source": "CP06",
+    "target": "DS02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0047"
+    ],
+    "id": "NET0033"
+  },
+  {
+    "source": "CP06",
+    "target": "DS04",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0048"
+    ],
+    "id": "NET0034"
+  },
+  {
+    "source": "CP07",
+    "target": "CT06",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0049"
+    ],
+    "id": "NET0035"
+  },
+  {
+    "source": "CP07",
+    "target": "CT10",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0050"
+    ],
+    "id": "NET0036"
+  },
+  {
+    "source": "CP07",
+    "target": "CT14",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0051"
+    ],
+    "id": "NET0037"
+  },
+  {
+    "source": "CP07",
+    "target": "CT15",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0052"
+    ],
+    "id": "NET0038"
+  },
+  {
+    "source": "CP07",
+    "target": "CT17",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0053"
+    ],
+    "id": "NET0039"
+  },
+  {
+    "source": "CP07",
+    "target": "DS03",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0054"
+    ],
+    "id": "NET0040"
+  },
+  {
+    "source": "CP09",
+    "target": "DS03",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0058"
+    ],
+    "id": "NET0041"
+  },
+  {
+    "source": "CP10",
+    "target": "DS03",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0059"
+    ],
+    "id": "NET0042"
+  },
+  {
+    "source": "CP14",
+    "target": "CS29",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0060"
+    ],
+    "id": "NET0043"
+  },
+  {
+    "source": "CP18",
+    "target": "CS01",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0091"
+    ],
+    "id": "NET0044"
+  },
+  {
+    "source": "CP18",
+    "target": "CS02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0092"
+    ],
+    "id": "NET0045"
+  },
+  {
+    "source": "CP18",
+    "target": "CS05",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0093"
+    ],
+    "id": "NET0046"
+  },
+  {
+    "source": "CP18",
+    "target": "CS06",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0094"
+    ],
+    "id": "NET0047"
+  },
+  {
+    "source": "CP18",
+    "target": "CS07",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0095"
+    ],
+    "id": "NET0048"
+  },
+  {
+    "source": "CP18",
+    "target": "CS08",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0096"
+    ],
+    "id": "NET0049"
+  },
+  {
+    "source": "CP18",
+    "target": "CS10",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0098"
+    ],
+    "id": "NET0050"
+  },
+  {
+    "source": "CP18",
+    "target": "CS11",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0099"
+    ],
+    "id": "NET0051"
+  },
+  {
+    "source": "CP18",
+    "target": "CS12",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0100"
+    ],
+    "id": "NET0052"
+  },
+  {
+    "source": "CP18",
+    "target": "CS14",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0102"
+    ],
+    "id": "NET0053"
+  },
+  {
+    "source": "CP18",
+    "target": "CS15",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0103"
+    ],
+    "id": "NET0054"
+  },
+  {
+    "source": "CP18",
+    "target": "CS16",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0104"
+    ],
+    "id": "NET0055"
+  },
+  {
+    "source": "CP18",
+    "target": "CS17",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0105"
+    ],
+    "id": "NET0056"
+  },
+  {
+    "source": "CP18",
+    "target": "CS18",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0106"
+    ],
+    "id": "NET0057"
+  },
+  {
+    "source": "CP18",
+    "target": "CS19",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0107"
+    ],
+    "id": "NET0058"
+  },
+  {
+    "source": "CP18",
+    "target": "CS20",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0108"
+    ],
+    "id": "NET0059"
+  },
+  {
+    "source": "CP18",
+    "target": "CS21",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0109"
+    ],
+    "id": "NET0060"
+  },
+  {
+    "source": "CP18",
+    "target": "CS22",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0110"
+    ],
+    "id": "NET0061"
+  },
+  {
+    "source": "CP18",
+    "target": "CS23",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0111"
+    ],
+    "id": "NET0062"
+  },
+  {
+    "source": "CP18",
+    "target": "CS24",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0112"
+    ],
+    "id": "NET0063"
+  },
+  {
+    "source": "CP18",
+    "target": "CS25",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0113"
+    ],
+    "id": "NET0064"
+  },
+  {
+    "source": "CP18",
+    "target": "CS27",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0114"
+    ],
+    "id": "NET0065"
+  },
+  {
+    "source": "CS01",
+    "target": "CA04",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0115"
+    ],
+    "id": "NET0066"
+  },
+  {
+    "source": "CS01",
+    "target": "CT01",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0116"
+    ],
+    "id": "NET0067"
+  },
+  {
+    "source": "CS01",
+    "target": "CT02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0117"
+    ],
+    "id": "NET0068"
+  },
+  {
+    "source": "CS01",
+    "target": "CT04",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0118"
+    ],
+    "id": "NET0069"
+  },
+  {
+    "source": "CS01",
+    "target": "CT05",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0119"
+    ],
+    "id": "NET0070"
+  },
+  {
+    "source": "CS01",
+    "target": "CT06",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0120"
+    ],
+    "id": "NET0071"
+  },
+  {
+    "source": "CS01",
+    "target": "CT07",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0121"
+    ],
+    "id": "NET0072"
+  },
+  {
+    "source": "CS01",
+    "target": "CT08",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0122"
+    ],
+    "id": "NET0073"
+  },
+  {
+    "source": "CS01",
+    "target": "CT09",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0123"
+    ],
+    "id": "NET0074"
+  },
+  {
+    "source": "CS01",
+    "target": "CT12",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0124"
+    ],
+    "id": "NET0075"
+  },
+  {
+    "source": "CS01",
+    "target": "CT13",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0125"
+    ],
+    "id": "NET0076"
+  },
+  {
+    "source": "CS01",
+    "target": "CT14",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0126"
+    ],
+    "id": "NET0077"
+  },
+  {
+    "source": "CS01",
+    "target": "CT15",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0127"
+    ],
+    "id": "NET0078"
+  },
+  {
+    "source": "CS01",
+    "target": "CT16",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0128"
+    ],
+    "id": "NET0079"
+  },
+  {
+    "source": "CS01",
+    "target": "CT17",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0129"
+    ],
+    "id": "NET0080"
+  },
+  {
+    "source": "CS01",
+    "target": "DS02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0130"
+    ],
+    "id": "NET0081"
+  },
+  {
+    "source": "CS02",
+    "target": "CT06",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0131"
+    ],
+    "id": "NET0082"
+  },
+  {
+    "source": "CS02",
+    "target": "CT07",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0132"
+    ],
+    "id": "NET0083"
+  },
+  {
+    "source": "CS02",
+    "target": "CT12",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0133"
+    ],
+    "id": "NET0084"
+  },
+  {
+    "source": "CS02",
+    "target": "CT13",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0134"
+    ],
+    "id": "NET0085"
+  },
+  {
+    "source": "CS02",
+    "target": "CT14",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0135"
+    ],
+    "id": "NET0086"
+  },
+  {
+    "source": "CS02",
+    "target": "CT15",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0136"
+    ],
+    "id": "NET0087"
+  },
+  {
+    "source": "CS02",
+    "target": "CT16",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0137"
+    ],
+    "id": "NET0088"
+  },
+  {
+    "source": "CS02",
+    "target": "CT17",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0138"
+    ],
+    "id": "NET0089"
+  },
+  {
+    "source": "CS03",
+    "target": "CT06",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0139"
+    ],
+    "id": "NET0090"
+  },
+  {
+    "source": "CS03",
+    "target": "CT07",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0140"
+    ],
+    "id": "NET0091"
+  },
+  {
+    "source": "CS03",
+    "target": "CT12",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0141"
+    ],
+    "id": "NET0092"
+  },
+  {
+    "source": "CS03",
+    "target": "CT13",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0142"
+    ],
+    "id": "NET0093"
+  },
+  {
+    "source": "CS03",
+    "target": "CT14",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0143"
+    ],
+    "id": "NET0094"
+  },
+  {
+    "source": "CS03",
+    "target": "CT15",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0144"
+    ],
+    "id": "NET0095"
+  },
+  {
+    "source": "CS03",
+    "target": "CT16",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0145"
+    ],
+    "id": "NET0096"
+  },
+  {
+    "source": "CS03",
+    "target": "CT17",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0146"
+    ],
+    "id": "NET0097"
+  },
+  {
+    "source": "CS04",
+    "target": "CA04",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0147"
+    ],
+    "id": "NET0098"
+  },
+  {
+    "source": "CS04",
+    "target": "CT01",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0148"
+    ],
+    "id": "NET0099"
+  },
+  {
+    "source": "CS04",
+    "target": "CT02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0149"
+    ],
+    "id": "NET0100"
+  },
+  {
+    "source": "CS04",
+    "target": "CT04",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0150"
+    ],
+    "id": "NET0101"
+  },
+  {
+    "source": "CS04",
+    "target": "CT05",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0151"
+    ],
+    "id": "NET0102"
+  },
+  {
+    "source": "CS04",
+    "target": "CT06",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0152"
+    ],
+    "id": "NET0103"
+  },
+  {
+    "source": "CS04",
+    "target": "CT07",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0153"
+    ],
+    "id": "NET0104"
+  },
+  {
+    "source": "CS04",
+    "target": "CT09",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0154"
+    ],
+    "id": "NET0105"
+  },
+  {
+    "source": "CS04",
+    "target": "CT12",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0155"
+    ],
+    "id": "NET0106"
+  },
+  {
+    "source": "CS04",
+    "target": "CT13",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0156"
+    ],
+    "id": "NET0107"
+  },
+  {
+    "source": "CS04",
+    "target": "CT14",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0157"
+    ],
+    "id": "NET0108"
+  },
+  {
+    "source": "CS04",
+    "target": "CT15",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0158"
+    ],
+    "id": "NET0109"
+  },
+  {
+    "source": "CS04",
+    "target": "CT16",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0159"
+    ],
+    "id": "NET0110"
+  },
+  {
+    "source": "CS04",
+    "target": "CT17",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0160"
+    ],
+    "id": "NET0111"
+  },
+  {
+    "source": "CS04",
+    "target": "DS02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0161"
+    ],
+    "id": "NET0112"
+  },
+  {
+    "source": "CS05",
+    "target": "CT02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0162"
+    ],
+    "id": "NET0113"
+  },
+  {
+    "source": "CS05",
+    "target": "CT06",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0163"
+    ],
+    "id": "NET0114"
+  },
+  {
+    "source": "CS05",
+    "target": "CT07",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0164"
+    ],
+    "id": "NET0115"
+  },
+  {
+    "source": "CS05",
+    "target": "CT12",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0165"
+    ],
+    "id": "NET0116"
+  },
+  {
+    "source": "CS05",
+    "target": "CT13",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0166"
+    ],
+    "id": "NET0117"
+  },
+  {
+    "source": "CS05",
+    "target": "CT14",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0167"
+    ],
+    "id": "NET0118"
+  },
+  {
+    "source": "CS05",
+    "target": "CT17",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0168"
+    ],
+    "id": "NET0119"
+  },
+  {
+    "source": "CS06",
+    "target": "CA04",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0169"
+    ],
+    "id": "NET0120"
+  },
+  {
+    "source": "CS06",
+    "target": "CS24",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0170"
+    ],
+    "id": "NET0121"
+  },
+  {
+    "source": "CS06",
+    "target": "CT01",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0171"
+    ],
+    "id": "NET0122"
+  },
+  {
+    "source": "CS06",
+    "target": "CT02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0172"
+    ],
+    "id": "NET0123"
+  },
+  {
+    "source": "CS06",
+    "target": "CT03",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0173"
+    ],
+    "id": "NET0124"
+  },
+  {
+    "source": "CS06",
+    "target": "CT05",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0174"
+    ],
+    "id": "NET0125"
+  },
+  {
+    "source": "CS06",
+    "target": "CT08",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0175"
+    ],
+    "id": "NET0126"
+  },
+  {
+    "source": "CS06",
+    "target": "CT09",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0176"
+    ],
+    "id": "NET0127"
+  },
+  {
+    "source": "CS06",
+    "target": "CT12",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0177"
+    ],
+    "id": "NET0128"
+  },
+  {
+    "source": "CS06",
+    "target": "CT14",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0178"
+    ],
+    "id": "NET0129"
+  },
+  {
+    "source": "CS06",
+    "target": "CT15",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0179"
+    ],
+    "id": "NET0130"
+  },
+  {
+    "source": "CS06",
+    "target": "CT17",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0180"
+    ],
+    "id": "NET0131"
+  },
+  {
+    "source": "CS06",
+    "target": "DS02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0181"
+    ],
+    "id": "NET0132"
+  },
+  {
+    "source": "CS07",
+    "target": "CS24",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0182"
+    ],
+    "id": "NET0133"
+  },
+  {
+    "source": "CS07",
+    "target": "CT01",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0183"
+    ],
+    "id": "NET0134"
+  },
+  {
+    "source": "CS07",
+    "target": "CT02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0184"
+    ],
+    "id": "NET0135"
+  },
+  {
+    "source": "CS07",
+    "target": "CT03",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0185"
+    ],
+    "id": "NET0136"
+  },
+  {
+    "source": "CS07",
+    "target": "CT05",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0186"
+    ],
+    "id": "NET0137"
+  },
+  {
+    "source": "CS07",
+    "target": "CT08",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0187"
+    ],
+    "id": "NET0138"
+  },
+  {
+    "source": "CS07",
+    "target": "CT09",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0188"
+    ],
+    "id": "NET0139"
+  },
+  {
+    "source": "CS07",
+    "target": "CT14",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0189"
+    ],
+    "id": "NET0140"
+  },
+  {
+    "source": "CS07",
+    "target": "CT17",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0190"
+    ],
+    "id": "NET0141"
+  },
+  {
+    "source": "CS08",
+    "target": "CT01",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0191"
+    ],
+    "id": "NET0142"
+  },
+  {
+    "source": "CS08",
+    "target": "CT02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0192"
+    ],
+    "id": "NET0143"
+  },
+  {
+    "source": "CS11",
+    "target": "CT03",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0195"
+    ],
+    "id": "NET0144"
+  },
+  {
+    "source": "CS12",
+    "target": "CT03",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0196"
+    ],
+    "id": "NET0145"
+  },
+  {
+    "source": "CS14",
+    "target": "CT10",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0197"
+    ],
+    "id": "NET0146"
+  },
+  {
+    "source": "CS14",
+    "target": "CT13",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0198"
+    ],
+    "id": "NET0147"
+  },
+  {
+    "source": "CS14",
+    "target": "CT17",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0199"
+    ],
+    "id": "NET0148"
+  },
+  {
+    "source": "CS14",
+    "target": "DS03",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0200"
+    ],
+    "id": "NET0149"
+  },
+  {
+    "source": "CS15",
+    "target": "CT10",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0201"
+    ],
+    "id": "NET0150"
+  },
+  {
+    "source": "CS15",
+    "target": "CT13",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0202"
+    ],
+    "id": "NET0151"
+  },
+  {
+    "source": "CS15",
+    "target": "CT17",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0203"
+    ],
+    "id": "NET0152"
+  },
+  {
+    "source": "CS15",
+    "target": "DS03",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0204"
+    ],
+    "id": "NET0153"
+  },
+  {
+    "source": "CS16",
+    "target": "DS03",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0205"
+    ],
+    "id": "NET0154"
+  },
+  {
+    "source": "CS17",
+    "target": "CT10",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0206"
+    ],
+    "id": "NET0155"
+  },
+  {
+    "source": "CS17",
+    "target": "CT17",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0207"
+    ],
+    "id": "NET0156"
+  },
+  {
+    "source": "CS17",
+    "target": "DS03",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0208"
+    ],
+    "id": "NET0157"
+  },
+  {
+    "source": "CS18",
+    "target": "CT05",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0209"
+    ],
+    "id": "NET0158"
+  },
+  {
+    "source": "CS18",
+    "target": "CT10",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0210"
+    ],
+    "id": "NET0159"
+  },
+  {
+    "source": "CS18",
+    "target": "CT13",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0211"
+    ],
+    "id": "NET0160"
+  },
+  {
+    "source": "CS18",
+    "target": "CT17",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0212"
+    ],
+    "id": "NET0161"
+  },
+  {
+    "source": "CS19",
+    "target": "CT10",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0213"
+    ],
+    "id": "NET0162"
+  },
+  {
+    "source": "CS20",
+    "target": "CT05",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0214"
+    ],
+    "id": "NET0163"
+  },
+  {
+    "source": "CS20",
+    "target": "CT10",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0215"
+    ],
+    "id": "NET0164"
+  },
+  {
+    "source": "CS28",
+    "target": "CS05",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0216"
+    ],
+    "id": "NET0165"
+  },
+  {
+    "source": "CT02",
+    "target": "DS02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0217"
+    ],
+    "id": "NET0166"
+  },
+  {
+    "source": "DD01",
+    "target": "CS02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0218"
+    ],
+    "id": "NET0167"
+  },
+  {
+    "source": "DD01",
+    "target": "CS15",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0219"
+    ],
+    "id": "NET0168"
+  },
+  {
+    "source": "DD02",
+    "target": "CS12",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0220"
+    ],
+    "id": "NET0169"
+  },
+  {
+    "source": "DD02",
+    "target": "CS15",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0221"
+    ],
+    "id": "NET0170"
+  },
+  {
+    "source": "DD02",
+    "target": "CS21",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0222"
+    ],
+    "id": "NET0171"
+  },
+  {
+    "source": "DD02",
+    "target": "CT11",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0223"
+    ],
+    "id": "NET0172"
+  },
+  {
+    "source": "DD03",
+    "target": "CS01",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0224"
+    ],
+    "id": "NET0173"
+  },
+  {
+    "source": "DD03",
+    "target": "CS02",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0225"
+    ],
+    "id": "NET0174"
+  },
+  {
+    "source": "DD03",
+    "target": "CS05",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0226"
+    ],
+    "id": "NET0175"
+  },
+  {
+    "source": "DD03",
+    "target": "CS06",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0227"
+    ],
+    "id": "NET0176"
+  },
+  {
+    "source": "DD03",
+    "target": "CS07",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0228"
+    ],
+    "id": "NET0177"
+  },
+  {
+    "source": "DD03",
+    "target": "CS08",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0229"
+    ],
+    "id": "NET0178"
+  },
+  {
+    "source": "DD03",
+    "target": "CS10",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0231"
+    ],
+    "id": "NET0179"
+  },
+  {
+    "source": "DD03",
+    "target": "CS11",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0232"
+    ],
+    "id": "NET0180"
+  },
+  {
+    "source": "DD03",
+    "target": "CS12",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0233"
+    ],
+    "id": "NET0181"
+  },
+  {
+    "source": "DD03",
+    "target": "CS14",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0235"
+    ],
+    "id": "NET0182"
+  },
+  {
+    "source": "DD03",
+    "target": "CS15",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0236"
+    ],
+    "id": "NET0183"
+  },
+  {
+    "source": "DD03",
+    "target": "CS17",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0237"
+    ],
+    "id": "NET0184"
+  },
+  {
+    "source": "DD03",
+    "target": "CS18",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0238"
+    ],
+    "id": "NET0185"
+  },
+  {
+    "source": "DD03",
+    "target": "CS19",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0239"
+    ],
+    "id": "NET0186"
+  },
+  {
+    "source": "DD03",
+    "target": "CS20",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0240"
+    ],
+    "id": "NET0187"
+  },
+  {
+    "source": "DD03",
+    "target": "CS21",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0241"
+    ],
+    "id": "NET0188"
+  },
+  {
+    "source": "DD03",
+    "target": "CS22",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0242"
+    ],
+    "id": "NET0189"
+  },
+  {
+    "source": "DD03",
+    "target": "CS23",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0243"
+    ],
+    "id": "NET0190"
+  },
+  {
+    "source": "DD03",
+    "target": "CS25",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0244"
+    ],
+    "id": "NET0191"
+  },
+  {
+    "source": "DD03",
+    "target": "CS26",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0245"
+    ],
+    "id": "NET0192"
+  },
+  {
+    "source": "DD03",
+    "target": "CS27",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0246"
+    ],
+    "id": "NET0193"
+  },
+  {
+    "source": "DD03",
+    "target": "CS28",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0247"
+    ],
+    "id": "NET0194"
+  },
+  {
+    "source": "DD03",
+    "target": "CT04",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0248"
+    ],
+    "id": "NET0195"
+  },
+  {
+    "source": "DD03",
+    "target": "CT11",
+    "type": "Depredación",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0249"
+    ],
+    "id": "NET0196"
+  },
+  {
+    "source": "BASE",
+    "target": "CS01",
+    "type": "Consumo de semillas",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0256",
+      "IT0284",
+      "IT0316",
+      "IT0341",
+      "IT0352",
+      "IT0405"
+    ],
+    "id": "NET0197"
+  },
+  {
+    "source": "BASE",
+    "target": "CS02",
+    "type": "Consumo de semillas",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0257",
+      "IT0285",
+      "IT0342",
+      "IT0353"
+    ],
+    "id": "NET0198"
+  },
+  {
+    "source": "BASE",
+    "target": "CS03",
+    "type": "Consumo de semillas",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0258",
+      "IT0286",
+      "IT0317",
+      "IT0343",
+      "IT0354"
+    ],
+    "id": "NET0199"
+  },
+  {
+    "source": "BASE",
+    "target": "CS05",
+    "type": "Frugivoría",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0259",
+      "IT0287",
+      "IT0344",
+      "IT0355",
+      "IT0407"
+    ],
+    "id": "NET0200"
+  },
+  {
+    "source": "BASE",
+    "target": "CS14",
+    "type": "Frugivoría",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0260",
+      "IT0288",
+      "IT0345",
+      "IT0356",
+      "IT0408"
+    ],
+    "id": "NET0201"
+  },
+  {
+    "source": "BASE",
+    "target": "CS15",
+    "type": "Frugivoría",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0261",
+      "IT0289",
+      "IT0346",
+      "IT0357",
+      "IT0409"
+    ],
+    "id": "NET0202"
+  },
+  {
+    "source": "BASE",
+    "target": "CT11",
+    "type": "Frugivoría",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0262",
+      "IT0290",
+      "IT0347",
+      "IT0358",
+      "IT0410"
+    ],
+    "id": "NET0203"
+  },
+  {
+    "source": "BASE",
+    "target": "CT14",
+    "type": "Frugivoría",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0263",
+      "IT0291",
+      "IT0348",
+      "IT0359",
+      "IT0411"
+    ],
+    "id": "NET0204"
+  },
+  {
+    "source": "BASE",
+    "target": "CT15",
+    "type": "Frugivoría",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0264",
+      "IT0292",
+      "IT0349",
+      "IT0360",
+      "IT0412"
+    ],
+    "id": "NET0205"
+  },
+  {
+    "source": "DETRITUS",
+    "target": "DD01",
+    "type": "Detritivoría / Detritivoría / descomposición",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0265",
+      "IT0277",
+      "IT0293",
+      "IT0301",
+      "IT0321",
+      "IT0333"
+    ],
+    "id": "NET0206"
+  },
+  {
+    "source": "DETRITUS",
+    "target": "DD02",
+    "type": "Detritivoría / Detritivoría / descomposición",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0266",
+      "IT0278",
+      "IT0294",
+      "IT0302",
+      "IT0322",
+      "IT0334"
+    ],
+    "id": "NET0207"
+  },
+  {
+    "source": "DETRITUS",
+    "target": "DD03",
+    "type": "Detritivoría / Detritivoría / descomposición",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0267",
+      "IT0279",
+      "IT0295",
+      "IT0303",
+      "IT0323",
+      "IT0335"
+    ],
+    "id": "NET0208"
+  },
+  {
+    "source": "DETRITUS",
+    "target": "DD04",
+    "type": "Saproxilia / Detritivoría / descomposición",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0268",
+      "IT0280",
+      "IT0296",
+      "IT0304",
+      "IT0324",
+      "IT0336"
+    ],
+    "id": "NET0209"
+  },
+  {
+    "source": "DETRITUS",
+    "target": "DD05",
+    "type": "Descomposición / saproxilia / Descomposición / saproxilia / Descomposición / saproxilia / Descomposición / saproxilia / Descomposición / saproxilia / Descomposición / saproxilia / Detritivoría / descomposición",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0269",
+      "IT0281",
+      "IT0297",
+      "IT0305",
+      "IT0325",
+      "IT0337"
+    ],
+    "id": "NET0210"
+  },
+  {
+    "source": "DETRITUS",
+    "target": "DD07",
+    "type": "Descomposición / saproxilia / Descomposición / saproxilia / Descomposición / saproxilia / Descomposición / saproxilia / Descomposición / saproxilia / Descomposición / saproxilia / Detritivoría / descomposición",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0271",
+      "IT0283",
+      "IT0299",
+      "IT0307",
+      "IT0327",
+      "IT0339"
+    ],
+    "id": "NET0211"
+  },
+  {
+    "source": "BASE",
+    "target": "CP01",
+    "type": "Herbivoría / Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0272",
+      "IT0308",
+      "IT0328",
+      "IT0361",
+      "IT0364",
+      "IT0378"
+    ],
+    "id": "NET0212"
+  },
+  {
+    "source": "BASE",
+    "target": "CP05",
+    "type": "Herbivoría / Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0273",
+      "IT0311",
+      "IT0329",
+      "IT0363",
+      "IT0367",
+      "IT0380",
+      "IT0414",
+      "IT0417"
+    ],
+    "id": "NET0213"
+  },
+  {
+    "source": "BASE",
+    "target": "CP13",
+    "type": "Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0274",
+      "IT0391",
+      "IT0397",
+      "IT0403",
+      "IT0421",
+      "IT0425"
+    ],
+    "id": "NET0214"
+  },
+  {
+    "source": "BASE",
+    "target": "CP14",
+    "type": "Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0275",
+      "IT0314",
+      "IT0330",
+      "IT0340",
+      "IT0351",
+      "IT0373",
+      "IT0392",
+      "IT0398",
+      "IT0404",
+      "IT0422",
+      "IT0426"
+    ],
+    "id": "NET0215"
+  },
+  {
+    "source": "BASE",
+    "target": "CP18",
+    "type": "Herbivoría / Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0276",
+      "IT0315",
+      "IT0331"
+    ],
+    "id": "NET0216"
+  },
+  {
+    "source": "BASE",
+    "target": "CP03",
+    "type": "Herbivoría / Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0300",
+      "IT0309",
+      "IT0350",
+      "IT0362",
+      "IT0365"
+    ],
+    "id": "NET0217"
+  },
+  {
+    "source": "BASE",
+    "target": "CP06",
+    "type": "Herbivoría / Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0312",
+      "IT0368",
+      "IT0381",
+      "IT0415",
+      "IT0418"
+    ],
+    "id": "NET0218"
+  },
+  {
+    "source": "BASE",
+    "target": "CP07",
+    "type": "Consumo de semillas / Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0313",
+      "IT0369",
+      "IT0382",
+      "IT0400"
+    ],
+    "id": "NET0219"
+  },
+  {
+    "source": "BASE",
+    "target": "CS04",
+    "type": "Consumo de semillas",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0318",
+      "IT0375",
+      "IT0387",
+      "IT0406"
+    ],
+    "id": "NET0220"
+  },
+  {
+    "source": "BASE",
+    "target": "CS16",
+    "type": "Consumo de semillas / Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0319",
+      "IT0376",
+      "IT0388"
+    ],
+    "id": "NET0221"
+  },
+  {
+    "source": "BASE",
+    "target": "CS17",
+    "type": "Consumo de semillas",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0320",
+      "IT0377",
+      "IT0389"
+    ],
+    "id": "NET0222"
+  },
+  {
+    "source": "BASE",
+    "target": "CP09",
+    "type": "Consumo de semillas / Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0371",
+      "IT0384"
+    ],
+    "id": "NET0223"
+  },
+  {
+    "source": "BASE",
+    "target": "CP10",
+    "type": "Consumo de semillas / Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0372",
+      "IT0385"
+    ],
+    "id": "NET0224"
+  },
+  {
+    "source": "BASE",
+    "target": "CP11",
+    "type": "Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0390",
+      "IT0395",
+      "IT0401",
+      "IT0419"
+    ],
+    "id": "NET0225"
+  },
+  {
+    "source": "BASE",
+    "target": "CP12",
+    "type": "Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0396",
+      "IT0402",
+      "IT0420"
+    ],
+    "id": "NET0226"
+  },
+  {
+    "source": "BASE",
+    "target": "CP15",
+    "type": "Herbivoría / Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Matriz 02 V0.1 (adaptada)",
+    "reference": "",
+    "note": "Candidato de la matriz original; no confirmado. Los recursos muertos se representan de forma agregada.",
+    "original_ids": [
+      "IT0399"
+    ],
+    "id": "NET0227"
+  },
+  {
+    "source": "BASE",
+    "target": "NX01",
+    "type": "Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis por gremio",
+    "reference": "",
+    "note": "Recurso basal agregado; no identifica una especie vegetal ni una observación local.",
+    "original_ids": [],
+    "id": "NET0228"
+  },
+  {
+    "source": "BASE",
+    "target": "NX02",
+    "type": "Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis por gremio",
+    "reference": "",
+    "note": "Recurso basal agregado; no identifica una especie vegetal ni una observación local.",
+    "original_ids": [],
+    "id": "NET0229"
+  },
+  {
+    "source": "BASE",
+    "target": "NX03",
+    "type": "Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis por gremio",
+    "reference": "",
+    "note": "Recurso basal agregado; no identifica una especie vegetal ni una observación local.",
+    "original_ids": [],
+    "id": "NET0230"
+  },
+  {
+    "source": "BASE",
+    "target": "NX04",
+    "type": "Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis por gremio",
+    "reference": "",
+    "note": "Recurso basal agregado; no identifica una especie vegetal ni una observación local.",
+    "original_ids": [],
+    "id": "NET0231"
+  },
+  {
+    "source": "BASE",
+    "target": "NX05",
+    "type": "Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis por gremio",
+    "reference": "",
+    "note": "Recurso basal agregado; no identifica una especie vegetal ni una observación local.",
+    "original_ids": [],
+    "id": "NET0232"
+  },
+  {
+    "source": "DETRITUS",
+    "target": "NX25",
+    "type": "Detritivoría / descomposición",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis por gremio",
+    "reference": "",
+    "note": "Recurso orgánico muerto agregado.",
+    "original_ids": [],
+    "id": "NET0233"
+  },
+  {
+    "source": "DETRITUS",
+    "target": "NX26",
+    "type": "Detritivoría / descomposición",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis por gremio",
+    "reference": "",
+    "note": "Recurso orgánico muerto agregado.",
+    "original_ids": [],
+    "id": "NET0234"
+  },
+  {
+    "source": "NX06",
+    "target": "CT07",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0235"
+  },
+  {
+    "source": "NX07",
+    "target": "CT07",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0236"
+  },
+  {
+    "source": "NX06",
+    "target": "CT06",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0237"
+  },
+  {
+    "source": "NX07",
+    "target": "CT06",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0238"
+  },
+  {
+    "source": "NX07",
+    "target": "CT04",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0239"
+  },
+  {
+    "source": "NX06",
+    "target": "CT12",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0240"
+  },
+  {
+    "source": "NX07",
+    "target": "CT12",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0241"
+  },
+  {
+    "source": "NX06",
+    "target": "CT14",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0242"
+  },
+  {
+    "source": "NX07",
+    "target": "CT14",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0243"
+  },
+  {
+    "source": "NX06",
+    "target": "CT17",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0244"
+  },
+  {
+    "source": "NX07",
+    "target": "CT17",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0245"
+  },
+  {
+    "source": "NX07",
+    "target": "CT13",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0246"
+  },
+  {
+    "source": "NX07",
+    "target": "CT15",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0247"
+  },
+  {
+    "source": "NX06",
+    "target": "CT09",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0248"
+  },
+  {
+    "source": "NX07",
+    "target": "CT09",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0249"
+  },
+  {
+    "source": "NX06",
+    "target": "DS02",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0250"
+  },
+  {
+    "source": "NX07",
+    "target": "DS02",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0251"
+  },
+  {
+    "source": "CP01",
+    "target": "NX24",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0252"
+  },
+  {
+    "source": "CP05",
+    "target": "NX24",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0253"
+  },
+  {
+    "source": "CS01",
+    "target": "NX24",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0254"
+  },
+  {
+    "source": "CS04",
+    "target": "NX24",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0255"
+  },
+  {
+    "source": "NX07",
+    "target": "NX24",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0256"
+  },
+  {
+    "source": "CP07",
+    "target": "NX24",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0257"
+  },
+  {
+    "source": "NX01",
+    "target": "CT10",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0258"
+  },
+  {
+    "source": "NX14",
+    "target": "CT10",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0259"
+  },
+  {
+    "source": "NX15",
+    "target": "CT10",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0260"
+  },
+  {
+    "source": "NX01",
+    "target": "DS03",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0261"
+  },
+  {
+    "source": "NX20",
+    "target": "DS03",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0262"
+  },
+  {
+    "source": "NX12",
+    "target": "CT02",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0263"
+  },
+  {
+    "source": "NX13",
+    "target": "CT02",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0264"
+  },
+  {
+    "source": "NX12",
+    "target": "CT01",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0265"
+  },
+  {
+    "source": "NX13",
+    "target": "CT01",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0266"
+  },
+  {
+    "source": "NX12",
+    "target": "CT03",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0267"
+  },
+  {
+    "source": "NX13",
+    "target": "CT03",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0268"
+  },
+  {
+    "source": "DD01",
+    "target": "NX23",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0269"
+  },
+  {
+    "source": "DD02",
+    "target": "NX23",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0270"
+  },
+  {
+    "source": "DD03",
+    "target": "NX23",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0271"
+  },
+  {
+    "source": "NX25",
+    "target": "NX23",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0272"
+  },
+  {
+    "source": "NX05",
+    "target": "CS15",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0273"
+  },
+  {
+    "source": "NX25",
+    "target": "CS15",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0274"
+  },
+  {
+    "source": "NX25",
+    "target": "CS11",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0275"
+  },
+  {
+    "source": "NX25",
+    "target": "CS12",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0276"
+  },
+  {
+    "source": "NX25",
+    "target": "CS05",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0277"
+  },
+  {
+    "source": "DD03",
+    "target": "NX12",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0278"
+  },
+  {
+    "source": "CP18",
+    "target": "NX12",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0279"
+  },
+  {
+    "source": "DD03",
+    "target": "NX13",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0280"
+  },
+  {
+    "source": "CP18",
+    "target": "NX13",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0281"
+  },
+  {
+    "source": "CP14",
+    "target": "NX22",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0282"
+  },
+  {
+    "source": "NX03",
+    "target": "NX22",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0283"
+  },
+  {
+    "source": "NX02",
+    "target": "CS29",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0284"
+  },
+  {
+    "source": "NX03",
+    "target": "CS29",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0285"
+  },
+  {
+    "source": "NX04",
+    "target": "CS29",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0286"
+  },
+  {
+    "source": "NX03",
+    "target": "CS27",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0287"
+  },
+  {
+    "source": "CA06",
+    "target": "NX08",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0288"
+  },
+  {
+    "source": "NX03",
+    "target": "NX08",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0289"
+  },
+  {
+    "source": "CA06",
+    "target": "NX09",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0290"
+  },
+  {
+    "source": "NX03",
+    "target": "NX09",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0291"
+  },
+  {
+    "source": "CA06",
+    "target": "NX10",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0292"
+  },
+  {
+    "source": "NX04",
+    "target": "NX10",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0293"
+  },
+  {
+    "source": "CA06",
+    "target": "NX11",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0294"
+  },
+  {
+    "source": "NX03",
+    "target": "NX11",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0295"
+  },
+  {
+    "source": "CA06",
+    "target": "NX14",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0296"
+  },
+  {
+    "source": "CP18",
+    "target": "NX14",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0297"
+  },
+  {
+    "source": "CA06",
+    "target": "NX15",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0298"
+  },
+  {
+    "source": "CP18",
+    "target": "NX15",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0299"
+  },
+  {
+    "source": "CP18",
+    "target": "NX16",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0300"
+  },
+  {
+    "source": "CP18",
+    "target": "NX17",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0301"
+  },
+  {
+    "source": "DD02",
+    "target": "NX18",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0302"
+  },
+  {
+    "source": "CP18",
+    "target": "NX18",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0303"
+  },
+  {
+    "source": "CP18",
+    "target": "NX19",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0304"
+  },
+  {
+    "source": "CA06",
+    "target": "NX20",
+    "type": "Depredación potencial",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis didáctica nueva",
+    "reference": "",
+    "note": "Presa candidata; tamaño, coocurrencia y dieta específicos por verificar.",
+    "original_ids": [],
+    "id": "NET0305"
+  },
+  {
+    "source": "BASE",
+    "target": "NX06",
+    "type": "Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis por gremio",
+    "reference": "",
+    "note": "Recurso basal potencial por dieta general.",
+    "original_ids": [],
+    "id": "NET0306"
+  },
+  {
+    "source": "BASE",
+    "target": "NX07",
+    "type": "Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis por gremio",
+    "reference": "",
+    "note": "Recurso basal potencial por dieta general.",
+    "original_ids": [],
+    "id": "NET0307"
+  },
+  {
+    "source": "BASE",
+    "target": "NX14",
+    "type": "Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis por gremio",
+    "reference": "",
+    "note": "Recurso basal potencial por dieta general.",
+    "original_ids": [],
+    "id": "NET0308"
+  },
+  {
+    "source": "BASE",
+    "target": "NX18",
+    "type": "Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis por gremio",
+    "reference": "",
+    "note": "Recurso basal potencial por dieta general.",
+    "original_ids": [],
+    "id": "NET0309"
+  },
+  {
+    "source": "BASE",
+    "target": "NX19",
+    "type": "Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis por gremio",
+    "reference": "",
+    "note": "Recurso basal potencial por dieta general.",
+    "original_ids": [],
+    "id": "NET0310"
+  },
+  {
+    "source": "BASE",
+    "target": "NX22",
+    "type": "Consumo de recurso vegetal",
+    "validation": "Pendiente",
+    "provenance": "Hipótesis por gremio",
+    "reference": "",
+    "note": "Recurso basal potencial por dieta general.",
+    "original_ids": [],
+    "id": "NET0311"
+  }
+]
