@@ -1120,5 +1120,60 @@
     "origin": "no_aplica",
     "kind": "resource",
     "validation": "Compartimento no vivo"
+  },
+  {
+    "id": "AG01",
+    "name": "Cabra",
+    "scientific": "Capra hircus",
+    "icon": "🐐",
+    "kind": "species",
+    "origin": "produccion",
+    "group": "primary",
+    "guild": "Herbívoro",
+    "validation": "Componente productivo opcional; presencia depende del escenario"
+  },
+  {
+    "id": "AG02",
+    "name": "Oveja",
+    "scientific": "Ovis aries",
+    "icon": "🐑",
+    "kind": "species",
+    "origin": "produccion",
+    "group": "primary",
+    "guild": "Herbívoro",
+    "validation": "Componente productivo opcional; presencia depende del escenario"
+  },
+  {
+    "id": "AG03",
+    "name": "Bovino",
+    "scientific": "Bos taurus",
+    "icon": "🐄",
+    "kind": "species",
+    "origin": "produccion",
+    "group": "primary",
+    "guild": "Herbívoro",
+    "validation": "Componente productivo opcional; presencia depende del escenario"
+  },
+  {
+    "id": "AG04",
+    "name": "Gallina",
+    "scientific": "Gallus gallus domesticus",
+    "icon": "🐔",
+    "kind": "species",
+    "origin": "produccion",
+    "group": "secondary",
+    "guild": "Omnívoro",
+    "validation": "Componente productivo opcional; presencia depende del escenario"
+  },
+  {
+    "id": "NAT01",
+    "name": "Guanaco",
+    "scientific": "Lama guanicoe",
+    "icon": "🦙",
+    "kind": "species",
+    "origin": "nativa",
+    "group": "primary",
+    "guild": "Herbívoro",
+    "validation": "Nativo histórico de Chile central; presencia local actual por verificar"
   }
 ]

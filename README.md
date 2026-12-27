@@ -1,35 +1,38 @@
-# EscleroNet V2.0
+# EscleroNet V2.4
+Laboratorio virtual del bosque esclerófilo chileno · Medicina Veterinaria.
+Desarrollado por Jorge Leichtle © 2026.
 
-Laboratorio virtual del bosque esclerófilo chileno para estudiantes de Medicina Veterinaria.
+## Instalar en GitHub Pages
+1. Extraer el ZIP. Contiene todos los archivos necesarios: no es un parche.
+2. Abrir el repositorio EscleroNet, rama y carpeta utilizadas por GitHub Pages (habitualmente `main` y raíz).
+3. Subir los archivos de la raíz y las carpetas `assets/` y `data/`, **conservando su estructura y reemplazando las versiones anteriores**. No subir el ZIP comprimido ni crear una carpeta V2.4 dentro del repositorio.
+4. Confirmar los cambios (commit). Esperar la publicación de Pages y actualizar la página (Ctrl+F5).
+5. Abrir `index.html`, `bosque.html` y `ecosistema.html` a través del mismo sitio.
 
-## Uso
+También puede probarse localmente con `python -m http.server 8000` en la raíz de los archivos extraídos y abriendo http://localhost:8000. No abrir el HTML por doble clic: la red usa fetch de archivos JSON.
 
-Red trófica interactiva con iconos por grupo, colores por compartimento, selección directa, arrastre de nodos, desplazamiento, zoom y vistas por nivel o circular. La vista inicial es focal. Red completa permite explorar todos los nodos. La pirámide es seleccionable; el catálogo, los filtros y las fichas permiten explorar las especies. La pestaña Exóticas e invasoras permite incluir/excluir los 16 taxones exóticos candidatos o domésticos. Las exclusiones se comparten entre las vistas. Análisis compara el escenario inicial y el actual y exporta un JSON.
+## Qué cambia
+- Nueva pestaña **Funcionamiento del ecosistema**: modelo conceptual de caja blanca con entradas de energía y materia, procesos y almacenamiento internos, salidas y transferencias.
+- Cinco vistas interactivas: visión general, energía, agua, carbono y nutrientes (rutas de N y P).
+- Cinco condiciones: referencia, sequía prolongada, incendio reciente, pastoreo intenso, restauración ecológica exitosa hipotética. Selección de compartimentos y comparación de seis indicadores cualitativos.
+- Preguntas de reflexión, mecanismos de cada vínculo conceptual, citas y supuestos.
+- Página introductoria: acceso al módulo nuevo y ajustes puntuales de referencias y enlaces a pisos vegetacionales oficiales. Se mantiene el mapa ilustrativo original y sus advertencias.
+- Inventario integrado: 104 taxones candidatos más 3 compartimentos fijos, 347 interacciones candidatas. Incluye guanaco (nativo y presente de inicio) y cuatro animales de producción con controles independientes.
+- No se altera la matriz de interacciones V2.3 ni la estética principal.
 
-## Actualizar GitHub Pages
-
-1. Descomprime el ZIP en tu equipo.
-2. Abre el repositorio existente https://github.com/recasichile/EscleroNet y entra a Code.
-3. Add file > Upload files. Sube el contenido de la carpeta descomprimida, conservando las rutas assets/ y data/.
-4. Confirma el commit (por ejemplo, “EscleroNet V2.0 — red trófica y pirámide interactiva”). Si Pages ya apunta a main / root, no cambies su configuración.
-5. Espera el despliegue y abre https://recasichile.github.io/EscleroNet/ (si ves la versión anterior, recarga con Ctrl+F5).
-
-Para prueba local: desde la raíz del proyecto ejecuta python -m http.server 8000 y abre http://localhost:8000. No abrir index.html directamente mediante file://, porque el navegador puede bloquear la carga de JSON. No se requieren librerías externas ni claves API.
-
-## Datos
-
-- 99 especies candidatas del inventario acordado: 19 primarios, 43 secundarios, 23 terciarios, 6 carroñeros, 8 descomponedores/detritívoros.
-- BASE, CARRION y DETRITUS son compartimentos no taxonómicos; no cuentan como especies.
-- Se mantienen los IDs de las especies que estaban en el inventario V0.1; los nuevos taxones utilizan NX.
-- 311 vínculos candidatos. Se adaptó la matriz Excel 02 V0.1: se excluyeron taxones no incluidos en la delimitación, se agregaron las plantas en BASE, se representó el material muerto en CARRION/DETRITUS y se unificaron pares repetidos. Los IDs originales se conservan en original_ids. Se añadieron hipótesis por gremio y algunas relaciones explícitas nuevas, sin darles categoría validada.
-- Todos los vínculos están pendientes. La chinita arlequín se mantiene sin vínculo específico candidato, para no forzar una relación.
-- Inventario, presencia local, taxonomía, origen, invasividad, estados UICN/RCE, dieta e interacciones requieren verificación. “Otros” no equivale a “nativa verificada”.
-- La posición trófica es didáctica; los consumidores pueden ocupar varios niveles.
-- La simulación representa exclusión de nodos y pérdida de vínculos del modelo; no estima abundancia, biomasa, intensidad, probabilidades de extinción ni cascadas poblacionales. La pérdida de todos los recursos modelados es una alerta estructural.
+## Interpretación y límites
+La red trófica y la caja blanca son módulos independientes. Cambiar escenarios ambientales no elimina especies automáticamente ni predice abundancia, mortalidad, transmisión de patógenos o intensidad de enlaces. Las flechas no están ponderadas, las direcciones son hipótesis didácticas, no resultados de una ecuación calibrada. El mapa no es cartografía oficial. La revisión taxonómica, de distribución, estado de conservación y evidencia por vínculo corresponde a la V2.5.
 
 ## Archivos
-- index.html, styles.css, app.js
-- data/species.json, data/interactions.json
-- assets/logo.webp
+- index.html, app.js, styles.css: red, pirámide, catálogo, filtros y análisis
+- bosque.html: módulo introductorio
+- ecosistema.html, ecosistema.js, ecosistema.css: caja blanca y escenarios
+- data/species.json, data/interactions.json: inventario y matriz candidatos
+- assets/logo.webp, assets/mapa-bosque-esclerofilo.webp: identidad y mapa
 
-Desarrollado por Jorge Leichtle © 2026
+## Comprobaciones de entrega
+- JavaScript: sintaxis de ambos módulos y pruebas de lógica con DOM simulado.
+- Comprobación de identificadores, integridad de 347 vínculos, filtros de ganado e introducidas, inclusión del guanaco, selección focal del puma y restauración.
+- Se probaron las 25 combinaciones de vistas × escenarios y la selección de todos los compartimentos, las tarjetas de comparación, los identificadores de citas y el reinicio del módulo.
+- Se verificaron las rutas locales de HTML y que las flechas no crucen compartimentos no conectados en sus coordenadas de diseño.
+- No fue posible ejecutar un navegador gráfico en el entorno de desarrollo. Queda pendiente la comprobación visual y funcional en GitHub Pages, especialmente en móvil.
