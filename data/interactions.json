@@ -2,7 +2,7 @@
   {
     "source": "CARRION",
     "target": "CA01",
-    "type": "Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia",
+    "type": "Carroñeo / necrofagia",
     "validation": "Pendiente",
     "provenance": "Matriz 02 V0.1 (adaptada)",
     "reference": "",
@@ -18,7 +18,7 @@
   {
     "source": "CARRION",
     "target": "CA02",
-    "type": "Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia",
+    "type": "Carroñeo / necrofagia",
     "validation": "Pendiente",
     "provenance": "Matriz 02 V0.1 (adaptada)",
     "reference": "",
@@ -34,7 +34,7 @@
   {
     "source": "CARRION",
     "target": "CA03",
-    "type": "Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia",
+    "type": "Carroñeo / necrofagia",
     "validation": "Pendiente",
     "provenance": "Matriz 02 V0.1 (adaptada)",
     "reference": "",
@@ -50,7 +50,7 @@
   {
     "source": "CARRION",
     "target": "CA04",
-    "type": "Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia",
+    "type": "Carroñeo / necrofagia",
     "validation": "Pendiente",
     "provenance": "Matriz 02 V0.1 (adaptada)",
     "reference": "",
@@ -65,7 +65,7 @@
   {
     "source": "CARRION",
     "target": "CA05",
-    "type": "Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia",
+    "type": "Carroñeo / necrofagia",
     "validation": "Pendiente",
     "provenance": "Matriz 02 V0.1 (adaptada)",
     "reference": "",
@@ -81,7 +81,7 @@
   {
     "source": "CARRION",
     "target": "CA06",
-    "type": "Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia / Carroñeo / necrofagia",
+    "type": "Carroñeo / necrofagia",
     "validation": "Pendiente",
     "provenance": "Matriz 02 V0.1 (adaptada)",
     "reference": "",
@@ -2720,7 +2720,7 @@
   {
     "source": "DETRITUS",
     "target": "DD01",
-    "type": "Detritivoría / Detritivoría / descomposición",
+    "type": "Detritivoría / descomposición",
     "validation": "Pendiente",
     "provenance": "Matriz 02 V0.1 (adaptada)",
     "reference": "",
@@ -2738,7 +2738,7 @@
   {
     "source": "DETRITUS",
     "target": "DD02",
-    "type": "Detritivoría / Detritivoría / descomposición",
+    "type": "Detritivoría / descomposición",
     "validation": "Pendiente",
     "provenance": "Matriz 02 V0.1 (adaptada)",
     "reference": "",
@@ -2756,7 +2756,7 @@
   {
     "source": "DETRITUS",
     "target": "DD03",
-    "type": "Detritivoría / Detritivoría / descomposición",
+    "type": "Detritivoría / descomposición",
     "validation": "Pendiente",
     "provenance": "Matriz 02 V0.1 (adaptada)",
     "reference": "",
@@ -2792,7 +2792,7 @@
   {
     "source": "DETRITUS",
     "target": "DD05",
-    "type": "Descomposición / saproxilia / Descomposición / saproxilia / Descomposición / saproxilia / Descomposición / saproxilia / Descomposición / saproxilia / Descomposición / saproxilia / Detritivoría / descomposición",
+    "type": "Descomposición / saproxilia / Detritivoría / descomposición",
     "validation": "Pendiente",
     "provenance": "Matriz 02 V0.1 (adaptada)",
     "reference": "",
@@ -2810,7 +2810,7 @@
   {
     "source": "DETRITUS",
     "target": "DD07",
-    "type": "Descomposición / saproxilia / Descomposición / saproxilia / Descomposición / saproxilia / Descomposición / saproxilia / Descomposición / saproxilia / Descomposición / saproxilia / Detritivoría / descomposición",
+    "type": "Descomposición / saproxilia / Detritivoría / descomposición",
     "validation": "Pendiente",
     "provenance": "Matriz 02 V0.1 (adaptada)",
     "reference": "",
@@ -2866,7 +2866,7 @@
   {
     "source": "BASE",
     "target": "CP13",
-    "type": "Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Consumo de recurso vegetal",
+    "type": "Nectarivoría / polinivoría / Consumo de recurso vegetal",
     "validation": "Pendiente",
     "provenance": "Matriz 02 V0.1 (adaptada)",
     "reference": "",
@@ -2884,7 +2884,7 @@
   {
     "source": "BASE",
     "target": "CP14",
-    "type": "Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Consumo de recurso vegetal",
+    "type": "Nectarivoría / polinivoría / Consumo de recurso vegetal",
     "validation": "Pendiente",
     "provenance": "Matriz 02 V0.1 (adaptada)",
     "reference": "",
@@ -3046,7 +3046,7 @@
   {
     "source": "BASE",
     "target": "CP11",
-    "type": "Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Consumo de recurso vegetal",
+    "type": "Nectarivoría / polinivoría / Consumo de recurso vegetal",
     "validation": "Pendiente",
     "provenance": "Matriz 02 V0.1 (adaptada)",
     "reference": "",
@@ -3062,7 +3062,7 @@
   {
     "source": "BASE",
     "target": "CP12",
-    "type": "Nectarivoría / polinivoría / Nectarivoría / polinivoría / Nectarivoría / polinivoría / Consumo de recurso vegetal",
+    "type": "Nectarivoría / polinivoría / Consumo de recurso vegetal",
     "validation": "Pendiente",
     "provenance": "Matriz 02 V0.1 (adaptada)",
     "reference": "",
