@@ -12,7 +12,8 @@ const refs=[
  ['Gómez-Fernández, N. A., Smith-Ramírez, C., Delpiano, C. A., Miranda, A., Vásquez, I. A. y Becerra, P. I. (2023). Facilitation by pioneer trees and herbivore exclusion allow regeneration of woody species in the semiarid ecosystem of central Chile. Applied Vegetation Science, 26, e12741.','https://doi.org/10.1111/avsc.12741','Experimento de exclusión de herbívoros y facilitación por árboles pioneros en sabanas degradadas cercanas a bosque nativo: evidencia contextual para regeneración, no para todos los sitios ni exclusivamente ganado.'],
  ['Espinoza, S. E., Yañez, M. A., Martínez, E. E., Carrasco-Benavides, M. R., Vaswani, S. A., Gajardo, J. y Magni, C. R. (2021). Influence of provenance origin on the early performance of two sclerophyllous Mediterranean species established in burned drylands. Scientific Reports, 11, 6212.','https://doi.org/10.1038/s41598-021-85599-3','Establecimiento de plantas en secano incendiado bajo manejo experimental; la recuperación depende de las condiciones locales.'],
  ['SIMBIO. Ecosistema terrestre: bosque esclerófilo mediterráneo costero de <i>Cryptocarya alba</i> – <i>Peumus boldus</i>.','https://simbio.mma.gob.cl/Ecosistemas/Details/42','Contexto territorial y piso vegetacional; no es un mapa de cobertura actual continua.'],
- ['SIMBIO. Ecosistema terrestre: bosque esclerófilo mediterráneo andino de <i>Lithraea caustica</i> – <i>Lomatia hirsuta</i>.','https://simbio.mma.gob.cl/Ecosistemas/VistaImpresion/47','Ejemplo de formación esclerófila del centro-sur.']
+ ['SIMBIO. Ecosistema terrestre: bosque esclerófilo mediterráneo andino de <i>Lithraea caustica</i> – <i>Lomatia hirsuta</i>.','https://simbio.mma.gob.cl/Ecosistemas/VistaImpresion/47','Ejemplo de formación esclerófila del centro-sur.'],
+ ['Weiner, J. (1992). Physiological limits to sustainable energy budgets in birds and mammals: Ecological implications. Trends in Ecology &amp; Evolution, 7(11), 384–388.','https://doi.org/10.1016/0169-5347(92)90009-Z','Modelo de asignación energética individual: ingreso, procesamiento, reservas, calor, trabajo y tejidos. Adaptación didáctica, sin parámetros fisiológicos específicos.']
 ];
 const R=ids=>ids.map(id=>'<a class="eco-reference-link" href="#eco-ref-'+id+'">['+id+']</a>').join('');
 // Slots represent locations on the conceptual diagram, not physical habitat positions.
@@ -186,6 +187,8 @@ function drawControls(){
 }
 function drawDiagram(){
  const l=layers[layer];
+ if(layer==='overview'||layer==='energy'){window.EscleroEnergia.render({current,layer,state,labels,R});return;}
+ window.EscleroEnergia.hide();
  $('layer-description').textContent=l.description;
  $('diagram-legend').innerHTML=l.types.map(t=>'<span style="--flow:'+colors[t]+'">'+names[t]+'</span>').join('')+'<span class="system-key">Límite del bosque esclerófilo</span>';
  const defs=Object.entries(colors).map(([c,v])=>'<marker id="arrow-'+c+'" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="'+v+'"/></marker>').join('');
@@ -213,7 +216,7 @@ function drawComparison(){
  $('scenario-question').innerHTML='<strong>Pregunta para reflexionar</strong><br>'+scenario.question;
 }
 function render(){drawControls();drawDiagram();drawComparison()}
-$('eco-reset').onclick=()=>{current='reference';layer='overview';selected='D';render();};
+$('eco-reset').onclick=()=>{current='reference';layer='overview';selected='D';window.EscleroEnergia.reset();render();};
 $('eco-references').innerHTML=refs.map(([title,url,context],i)=>'<li id="eco-ref-'+(i+1)+'">'+title+' <a href="'+url+'" target="_blank" rel="noopener noreferrer">Consultar fuente</a>. <span class="muted">'+context+'</span></li>').join('');
 render();
 })();
