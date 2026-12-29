@@ -1,4 +1,4 @@
-/* EscleroNet V2.43. Localizador regional; no cartografía de cobertura actual. */
+/* EscleroNet V2.5. Localizador regional; no cartografía de cobertura actual. */
 (() => {
   'use strict';
   const select = document.getElementById('forest-region');

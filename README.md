@@ -1,29 +1,30 @@
-# EscleroNet — V2.43
+# EscleroNet V2.5
 
-Actualización del laboratorio virtual del bosque esclerófilo chileno para GitHub Pages, sobre la V2.4.2. 
+Laboratorio virtual de redes tróficas del bosque esclerófilo chileno.
 Desarrollado por Jorge Leichtle © 2026.
 
-## Cambios
-- Nueva portada (index.html), organizada en Conoce, Explora y Experimenta. Destaca las relaciones flora–fauna–ser humano.
-- El simulador de redes, pirámide, catálogo, filtros y análisis pasa a red.html. Los enlaces anteriores a index.html#red, #pyramid, #catalog, #exotics y #analysis se redirigen a su módulo.
-- Servicios ecosistémicos y Una Salud (servicios.html): explicaciones, referencias y tres casos didácticos desplegables.
-- Sobre EscleroNet (sobre.html): propósito del laboratorio, objetivos, las imágenes proporcionadas por el autor y trabajo con Registro de Carnívoros Silvestres de Chile (RECASI).
-- Navegación compartida y acceso a Inicio en todas las páginas; estilos adaptables a pantallas pequeñas.
-- Se conservan los datos, filtros y modelos previos (incluido guanaco por defecto).
+## Qué cambia
 
-## Instalación
-1. Descomprimir el archivo ZIP.
-2. Entrar a https://github.com/recasichile/EscleroNet/upload/main.
-3. Copiar los archivos extraídos al directorio raíz del repositorio, manteniendo la carpeta assets/ y sus archivos. No subir el ZIP ni una carpeta contenedora.
-4. Reemplazar los archivos de igual nombre y añadir los nuevos. Confirmar con el mensaje "EscleroNet V2.43".
-5. Mantener los demás archivos que ya están en el repositorio: especialmente data/, assets/logo.webp, styles.css, ecosistema.css, ecosistema.js y energia.css.
-6. Esperar a que GitHub Pages publique los cambios y abrir https://recasichile.github.io/EscleroNet/.
+- Nueva portada centrada en el simulador de redes tróficas.
+- Cuatro pestañas principales en todas las páginas: Inicio, Simulador, El bosque esclerófilo y Sobre EscleroNet.
+- En Simulador se agrupan en una navegación secundaria la red trófica, pirámide, catálogo, especies exóticas y domésticas, análisis de escenarios y flujo de energía (que conserva las capas de agua, carbono y nutrientes).
+- En El bosque esclerófilo se agrupan las características del bosque, los servicios ecosistémicos y Una Salud.
+- Sobre EscleroNet conserva sus objetivos, la imagen de valoración del bosque y el logotipo de RECASI.
+- Se preservan las URLs existentes, incluido el redireccionamiento de las antiguas pestañas de index.html, los modelos, el inventario, el control de animales domésticos y de producción, y el guanaco incluido por defecto.
+- Esta actualización es de organización, navegación y diseño. No modifica los datos ni valida nuevos vínculos tróficos.
 
-Este ZIP es una actualización, no una instalación independiente. Incluye también los recursos de bosque de la V2.4.2 para mantener su vista y mapa.
+## Actualizar GitHub Pages
 
-## Evidencia y límites
-El catálogo y las interacciones son didácticos; su validación bibliográfica sigue en desarrollo. Los escenarios no predicen abundancias, extinciones ni transmisión de enfermedades. El módulo Una Salud es conceptual y contiene preguntas de aplicación; no es un modelo epidemiológico.
+1. Descarga y descomprime el ZIP.
+2. Abre https://github.com/recasichile/EscleroNet/upload/main.
+3. Sube los archivos extraídos al directorio raíz del repositorio manteniendo la carpeta assets/ y su contenido. No subas el ZIP ni una carpeta contenedora.
+4. Conserva los archivos preexistentes que no se incluyen, en particular data/, assets/logo.webp, styles.css, ecosistema.css, ecosistema.js y energia.css.
+5. Confirma los cambios como "EscleroNet V2.5".
+6. Una vez completado el despliegue, prueba https://recasichile.github.io/EscleroNet/.
 
-Referencias en servicios.html: Smith-Ramírez et al. (2023), Ministerio del Medio Ambiente / GEF Montaña y OMS (2021).
-Fotografía del bosque: S. Teillier, Wikimedia Commons, CC BY-SA 4.0; crédito y enlaces en portada/página del bosque.
-Las imágenes «I love bosque esclerófilo» y logo RECASI fueron proporcionadas por el usuario.
+Este paquete es una actualización sobre V2.43; incluye también las imágenes y el atlas de la V2.4.2 para conservar el diseño. No es una instalación independiente.
+
+## Límites didácticos y fuentes
+
+El inventario y los vínculos siguen siendo candidatos en proceso de validación. Las exclusiones permiten comparar cambios estructurales, no predicen abundancias, extinciones ni transmisión de enfermedades. Las referencias de los módulos El bosque y Servicios y Una Salud se conservan íntegramente.
+La fotografía de portada tiene crédito de S. Teillier (2018), Wikimedia Commons, CC BY-SA 4.0, con enlaces de atribución. Las imágenes de «I love bosque esclerófilo» y RECASI fueron proporcionadas por el autor del proyecto.

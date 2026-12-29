@@ -1,5 +1,5 @@
 'use strict';
-/* EscleroNet 2.43. Ejercicio energético independiente de la red de vínculos candidatos. */
+/* EscleroNet 2.5. Ejercicio energético independiente de la red de vínculos candidatos. */
 (() => {
 const $=id=>document.getElementById(id);
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -185,7 +185,7 @@ function initWeiner(){
  fillAnimalSelect();
  for(const [id,set] of [['weiner-met',v=>met=v],['weiner-prod',v=>ret=v],['weiner-work',v=>activity=v]])$(id).oninput=()=>{set(Number($(id).value));drawWeiner()};
  $('reset-weiner').onclick=()=>{met=65;ret=20;activity=40;drawWeiner()};
- fetch('data/species.json?v=2.43').then(r=>{if(!r.ok)throw new Error('Inventario no disponible');return r.json()}).then(all=>{
+ fetch('data/species.json?v=2.5').then(r=>{if(!r.ok)throw new Error('Inventario no disponible');return r.json()}).then(all=>{
   const consumers=all.filter(s=>s.kind==='species'&&groupLabels[s.group]);if(!consumers.length)return;
   animalList=consumers;
   if(!animalInteracted&&requested&&consumers.some(a=>a.id===requested))animalId=requested;

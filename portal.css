@@ -1,4 +1,4 @@
-/* EscleroNet V2.43 · portada, navegación, servicios ecosistémicos y presentación del proyecto. */
+/* EscleroNet V2.5 · portada, navegación, servicios ecosistémicos y presentación del proyecto. */
 :root {--portal-bg:#F5F6EF;--portal-deep:#0d3325;--portal-soft:#e7efe0;--portal-warm:#f2e8d9}
 .portal-nav{padding:8px max(3%,calc((100% - 1480px)/2));gap:3px;flex-wrap:wrap;align-items:center;justify-content:center}
 .portal-nav .learn-tab,.portal-nav button{font-size:.82rem;padding:10px 11px;min-height:40px;border-radius:8px;flex-shrink:0}
@@ -122,3 +122,49 @@
 @media(max-width:1050px){.portal-nav{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:8px 3%}.portal-nav .home-tab{position:sticky;left:0;z-index:4}.portal-nav .learn-tab,.portal-nav button{font-size:.8rem;padding:10px}.portal-relation{padding:14px;gap:10px}.portal-relation-icon{width:40px;height:40px;font-size:1.35rem}}
 @media(max-width:760px){.brand img{width:72px;height:64px}.brand h1{font-size:1.6rem}.portal-main{padding:16px 4% 8px}.portal-hero{min-height:350px;padding:32px 24px 45px}.portal-relations-grid,.portal-module-grid,.portal-services-grid,.portal-goals{grid-template-columns:1fr}.portal-relation{padding:16px}.portal-module header{min-height:auto}.portal-health-diagram{grid-template-columns:1fr;gap:9px;margin:14px 0 22px}.portal-health-node::after{display:none}.portal-health-center{grid-column:auto;margin-top:0}.portal-about-intro{grid-template-columns:1fr;gap:18px}.portal-love-forest img{max-width:230px}.portal-service ul{font-size:.9rem}.portal-relation p{font-size:.9rem}}
 @media(max-width:430px){.portal-hero-copy h2{font-size:2.65rem}.portal-hero{padding:28px 18px 46px}.portal-hero:before{background:linear-gradient(90deg,#0b3022f0,#0b3022b5)}.portal-photo-credit{font-size:.60rem;bottom:6px;right:7px}.portal-actions{align-items:stretch}.portal-actions a{width:100%}.portal-paper{padding:16px}.portal-partner{align-items:flex-start;gap:12px}.portal-partner img{width:60px;height:60px}.portal-health-strip{padding:14px 15px}}
+
+/* V2.5: four main entry points; tools grouped within the simulator. */
+.portal-nav{padding:9px max(3%,calc((100% - 1480px)/2));gap:9px;justify-content:center;overflow:visible;flex-wrap:wrap;white-space:normal}
+.portal-nav .learn-tab{font-size:.94rem;font-weight:650;padding:10px 18px;justify-content:center;white-space:normal;min-height:42px;text-align:center}
+.portal-nav .home-tab,.portal-nav .sim-primary{position:static;box-shadow:none;background:transparent;color:var(--forest);border:1px solid transparent}
+.portal-nav .home-tab:hover,.portal-nav .sim-primary:hover{background:#e6eedc;color:var(--forest)}
+.portal-nav .learn-tab.active,.portal-nav .learn-tab[aria-current="true"],.portal-nav .learn-tab[aria-current="page"]{background:#e6eedc;color:var(--forest);border:1px solid #c4d6b8}
+.portal-nav .sim-primary{background:var(--forest);color:#fff;border-color:var(--forest)}
+.portal-nav .sim-primary:is(.active,[aria-current="true"],[aria-current="page"]){background:var(--forest);color:#fff;border-color:var(--forest)}
+.portal-nav .sim-primary:hover{background:#315c36;color:#fff}
+.portal-nav .home-tab[aria-current="page"]{box-shadow:none;background:#e6eedc;color:var(--forest)}
+.section-nav{background:#edf2e7;padding:8px max(3%,calc((100% - 1480px)/2));gap:7px;justify-content:center;flex-wrap:wrap;white-space:normal;overflow:visible}
+.section-nav button,.section-nav .learn-tab{font-size:.87rem;min-height:40px;padding:9px 13px;text-align:center;justify-content:center;border:1px solid transparent;white-space:normal}
+.section-nav button.active,.section-nav .learn-tab.active{background:#fff;border-color:#b4c9ab;color:var(--forest);box-shadow:0 1px 3px #123d2b0b}
+.section-nav :is(button,a):hover{background:#fff;color:var(--forest)}
+.section-nav :is(button,a):focus-visible{outline:3px solid #739c3c;outline-offset:2px}
+.focused-home{max-width:1260px}
+.focus-hero{min-height:350px}
+.focus-hero .portal-hero-copy h2{font-size:clamp(2.5rem,5.15vw,4.3rem);max-width:620px}
+.focus-hero .portal-hero-copy>p{max-width:525px}
+.focus-tools{margin:24px 0 0}
+.focus-tools-header{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 14px;margin-bottom:13px}
+.focus-tools-header h2,.focus-context h2{font-size:clamp(1.45rem,2.4vw,1.95rem);font-weight:500;margin:0;line-height:1.2}
+.focus-tools-header p{font-size:.9rem;color:var(--muted);margin:0}
+.focus-tool-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.focus-tool-grid a{display:flex;align-items:center;gap:12px;min-height:84px;padding:13px 15px;background:white;border:1px solid var(--line);border-radius:11px;text-decoration:none;color:var(--forest);transition:background .15s,border-color .15s}
+.focus-tool-grid a:hover{background:#eef3e8;border-color:#9bb88c}
+.focus-tool-grid a:first-child{background:#e8efdd;border-color:#a8be94}
+.focus-tool-grid a span:last-child{min-width:0}
+.focus-tool-icon{display:grid;place-items:center;flex-shrink:0;width:43px;height:43px;border-radius:9px;background:#f0f4e9;font-size:1.45rem}
+.focus-tool-grid strong{display:block;font-size:.93rem;line-height:1.25}
+.focus-tool-grid small{display:block;color:#637467;font-size:.77rem;margin-top:4px;line-height:1.35}
+.focus-context{display:grid;grid-template-columns:1fr minmax(260px,.85fr);gap:15px 24px;align-items:center;background:#e9efdf;border:1px solid #d3dfc7;border-radius:14px;margin:24px 0 4px;padding:20px 24px}
+.focus-context h2{margin:0 0 8px}
+.focus-context-intro p{margin:0;color:#425b48;font-size:.91rem}
+.focus-connection{display:flex;align-items:center;justify-content:center;gap:10px}
+.focus-connection>span:not(.focus-arrow){display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1;min-width:0;max-width:108px;gap:4px;padding:10px 4px;background:#fff;border:1px solid #d6e1cf;border-radius:10px}
+.focus-connection>span>span{font-size:1.7rem}
+.focus-connection strong{font-size:.87rem;color:var(--forest)}
+.focus-arrow{font-size:1.35rem;color:#5e8051;font-weight:700}
+.focus-context-links{grid-column:1/-1;display:flex;gap:10px 17px;flex-wrap:wrap;border-top:1px solid #d0dcc5;padding-top:12px}
+.focus-context-links a{color:var(--forest);text-decoration:none;font-weight:650;font-size:.88rem}
+.focus-context-links a:hover{text-decoration:underline}
+.focus-context-links a span{color:#66874f;margin-left:4px}
+@media(max-width:900px){.focus-context{grid-template-columns:1fr}.focus-connection{justify-content:flex-start}.focus-context-links{grid-column:auto}.focus-tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.portal-nav .learn-tab{padding:10px 12px;font-size:.86rem}}
+@media(max-width:550px){.portal-nav{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:8px 4%}.portal-nav .learn-tab{padding:8px;min-height:42px}.section-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:6px 4%}.section-nav button,.section-nav .learn-tab{font-size:.81rem;padding:7px;min-height:40px}.forest-nav{grid-template-columns:repeat(3,minmax(0,1fr))}.forest-nav .learn-tab{padding:7px 4px;font-size:.76rem}.focus-hero .portal-hero-copy h2{font-size:2.7rem;line-height:1.04}.focus-tool-grid{gap:8px}.focus-tool-grid a{align-items:flex-start;flex-direction:column;gap:8px;padding:12px;min-height:108px}.focus-tool-grid strong{font-size:.86rem;overflow-wrap:anywhere}.focus-tool-grid small{font-size:.75rem}.focus-tool-icon{width:36px;height:36px;font-size:1.25rem}.focus-context{padding:16px;gap:14px}.focus-connection{gap:6px}.focus-context-links{gap:8px 14px}.focus-context-links a{font-size:.83rem}}
