@@ -1,4 +1,4 @@
-/* EscleroNet V2.4.2 — módulo introductorio / atlas regional */
+/* EscleroNet V2.43 — módulo introductorio / atlas regional */
 .forest-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.13fr);gap:clamp(18px,3vw,36px);align-items:center}
 .forest-intro-copy p{margin:0 0 .9rem}
 .forest-facts{display:grid;gap:0;margin:20px 0 0;border-top:1px solid var(--line)}
