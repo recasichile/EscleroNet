@@ -1,17 +1,34 @@
-# EscleroNet V2.4.1
+# EscleroNet V2.4.2
 Laboratorio virtual del bosque esclerófilo chileno · Medicina Veterinaria.
 Desarrollado por Jorge Leichtle © 2026.
 
-## Instalar en GitHub Pages
-1. Extraer el ZIP. El paquete contiene el sitio completo, incluidas las carpetas `data/` y `assets/`.
-2. Abrir el repositorio https://github.com/recasichile/EscleroNet, rama y carpeta que utiliza GitHub Pages (habitualmente `main` y raíz).
-3. Subir los archivos y carpetas descomprimidos **a la raíz del repositorio**, conservando su estructura y reemplazando las versiones anteriores. No subir el ZIP ni crear otra carpeta V2.4.1 dentro del repositorio.
-4. Confirmar los cambios (commit). Esperar la publicación y actualizar el navegador (Ctrl+F5).
-5. Abrir https://recasichile.github.io/EscleroNet/ y comprobar que el botón **Inicio** y la pestaña **Funcionamiento del ecosistema** funcionan.
+## Actualizar en GitHub Pages desde V2.4.1
 
-Si se actualiza desde la V2.4 y se prefiere subir únicamente los cambios: reemplazar `index.html`, `bosque.html`, `ecosistema.html`, `app.js`, `styles.css`, `ecosistema.js` y `README.md`; añadir `energia.js` y `energia.css`. No modificar ni borrar las carpetas `assets/` y `data/`, ni el archivo `ecosistema.css`.
+Este ZIP es un parche, no una instalación completa. Extraerlo y subir su contenido a la raíz del repositorio https://github.com/recasichile/EscleroNet (rama/carpeta publicada), manteniendo exactamente la ruta `assets/` de las dos imágenes nuevas.
 
-También puede probarse localmente con `python -m http.server 8000` en la raíz extraída y abriendo http://localhost:8000. No abrir los HTML por doble clic porque utilizan fetch de JSON. El botón Inicio lleva deliberadamente a la URL pública especificada.
+### Reemplazar
+- `index.html`, `bosque.html`, `ecosistema.html`: versión visible 2.4.2 y referencias de caché.
+- `app.js`, `energia.js`: actualización de etiqueta de versión/caché, sin cambios en el modelo.
+- `README.md`: historial e instrucciones.
+
+### Añadir
+- `bosque.css`, `bosque.js`: presentación y selector regional del módulo introductorio.
+- `assets/bosque-esclerofilo-chile.jpg`: fotografía con atribución y licencia.
+- `assets/mapa-regiones-chile.png`: base regional cartográfica, con atribución y licencia.
+
+No borrar `data/`, `assets/logo.webp`, `styles.css`, `ecosistema.css`, `ecosistema.js`, `energia.css` ni los archivos existentes. El antiguo mapa pixel art puede permanecer sin uso. No subir el ZIP directamente, ni crear una carpeta V2.4.2 dentro de la raíz. Realizar commit y esperar GitHub Pages; refrescar con Ctrl+F5. Revisar la pestaña «¿Qué es el bosque esclerófilo chileno?» en un computador y en un teléfono.
+
+## Mejoras 2.4.2
+- Fotografía real de una ladera de bosque esclerófilo chileno, con crédito visible.
+- Localizador regional interactivo con Coquimbo, Valparaíso, Metropolitana, O’Higgins, Maule, Ñuble y Biobío, selección por mapa o lista.
+- Fichas regionales con ejemplos bibliográficos de pisos vegetacionales; distingue costa, interior y Andes.
+- El mapa representa la ubicación de regiones, NO cobertura actual, área, altitudes ni distribución de taxones. Las fichas previas a 2018 usan la organización regional anterior de Ñuble; para delimitar pisos específicos se remite al catálogo cartográfico oficial.
+- Se eliminaron los datos no validados de la ilustración de pixel art y se conservaron todos los módulos e inventario del simulador.
+- Fotografía: S. Teillier, 2018, Wikimedia Commons, CC BY-SA 4.0 (versión redimensionada): https://commons.wikimedia.org/wiki/File:Bosque_esclerofilo-chile.jpg — https://creativecommons.org/licenses/by-sa/4.0/
+- Base cartográfica administrativa: Plarenas, 2025, Wikimedia Commons, CC BY 4.0 (versión rasterizada y recorte visual desaturado): https://commons.wikimedia.org/wiki/File:Mapa-chile-bis.svg — https://creativecommons.org/licenses/by/4.0/
+- Fuente de formaciones: fichas oficiales SIMBIO (pisos 41, 42, 43, 44, 46 y 47), Luebert y Pliscoff (2017). Metadato de cartografía oficial: https://geoportal.cl/geoportal/catalog/32581/pisos-vegetacionales-de-luebert-y-pliscoff-2017. No fue posible descargar la capa de polígonos durante la preparación; el mapa no es una capa SIG de vegetación.
+
+## Historial
 
 ## Mejoras 2.4.1
 - Botón **Inicio** en la primera posición de la navegación de todos los módulos. Permanece accesible en el desplazamiento horizontal de pestañas.
@@ -26,17 +43,7 @@ También puede probarse localmente con `python -m http.server 8000` en la raíz 
 ## Interpretación
 La red y la caja blanca son módulos independientes. La cadena de cuatro niveles es una representación simplificada, no una afirmación de dieta, jerarquía fija de cada especie ni balance de campo. En el ejemplo P(n+1) = P(n) × eficiencia: P es producción neta y no energía ingerida. El presupuesto individual es un ejercicio de asignación, no una estimación de requerimientos energéticos o nutricionales de cada especie. No predice abundancia, mortalidad, transmisión, biomasa ni intensidad de vínculos. La materia puede reciclarse; la energía se disipa. La evidencia de interacciones del inventario aún está pendiente de validación V2.5.
 
-## Comprobaciones de entrega
-- Sintaxis de los tres archivos JavaScript y rutas HTML locales; botón de inicio presente en las tres páginas.
-- Pruebas de lógica con DOM simulado: 25 combinaciones de vistas y escenarios, 17 compartimentos de la nueva caja blanca, sliders, selección de consumidor, enlace desde ficha, reinicio y referencias.
-- Pruebas de conservación del presupuesto de 100 unidades para todas las combinaciones de los incrementos de los tres controles.
-- Verificación de datos sin cambios respecto de la V2.4: 104 taxones, 347 conexiones candidatas, filtros, guanaco y pestañas de red.
-- No se dispuso de navegador gráfico en el entorno de desarrollo. Queda pendiente comprobar la presentación visual y la experiencia en GitHub Pages (incluido móvil).
-
-## Archivos
-- `index.html`, `app.js`, `styles.css`: red, pirámide, catálogo, filtros y análisis.
-- `bosque.html`: descripción del bosque esclerófilo.
-- `ecosistema.html`, `ecosistema.js`, `ecosistema.css`: caja blanca, escenarios y ciclos.
-- `energia.js`, `energia.css`: caja blanca ampliada y presupuesto energético.
-- `data/species.json`, `data/interactions.json`: inventario y matriz candidata.
-- `assets/logo.webp`, `assets/mapa-bosque-esclerofilo.webp`: identidad y mapa.
+## Comprobaciones de esta entrega
+- Sintaxis de JavaScript y rutas locales verificadas contra la estructura del sitio V2.4.1, con assets e inventario existentes.
+- Prueba de lógica de selección de las siete regiones y sincronización entre mapa y lista con DOM simulado.
+- El entorno no tenía un navegador gráfico funcional; queda pendiente la comprobación visual de la publicación real de GitHub Pages.

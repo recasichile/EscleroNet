@@ -1,0 +1,52 @@
+/* EscleroNet V2.4.2 — módulo introductorio / atlas regional */
+.forest-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.13fr);gap:clamp(18px,3vw,36px);align-items:center}
+.forest-intro-copy p{margin:0 0 .9rem}
+.forest-facts{display:grid;gap:0;margin:20px 0 0;border-top:1px solid var(--line)}
+.forest-facts>div{padding:10px 0;display:grid;grid-template-columns:minmax(85px,.37fr) 1fr;gap:10px;border-bottom:1px solid var(--line)}
+.forest-facts dt{font-size:.85rem;font-weight:750;color:var(--forest)}
+.forest-facts dd{margin:0;font-size:.88rem;color:var(--ink)}
+.learn .forest-portrait img{aspect-ratio:3/2;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.forest-portrait a:first-child{display:block}
+.forest-distribution>p{max-width:1000px;margin:0 0 20px}
+.forest-explorer{display:grid;grid-template-columns:minmax(260px,.78fr) minmax(0,1.22fr);gap:18px;align-items:start}
+.forest-map-card,.forest-region-card{border:1px solid var(--line);border-radius:12px;padding:16px;background:#fafbf7;min-width:0}
+.forest-map-card h3{margin:0 0 12px;color:var(--forest);font-size:1rem}
+.forest-map{position:relative;aspect-ratio:180/260;max-width:350px;margin:0 auto;overflow:hidden;isolation:isolate;border:1px solid #d5e3da;border-radius:10px;background:#eaf2ec}
+.forest-map .forest-map-base{position:absolute;display:block;max-width:none;width:271.666667%;height:384.615385%;left:-30.555556%;top:-107.692308%;filter:grayscale(1);opacity:.68;pointer-events:none}
+.forest-map-wash{position:absolute;inset:0;background:linear-gradient(90deg,transparent 45%,rgba(234,242,236,.72) 58%,#eaf2ec 84%);pointer-events:none}
+.forest-ocean,.forest-north{position:absolute;color:#47695d;font-size:clamp(.65rem,1.15vw,.83rem);font-weight:650;pointer-events:none}
+.forest-ocean{left:5%;top:66%;line-height:1.15;text-align:left}
+.forest-north{right:5%;top:4%}
+.forest-map .forest-pin{position:absolute;top:var(--y);left:var(--x);transform:translate(-15px,-50%);display:flex;align-items:center;gap:5px;padding:0 6px 0 0;min-height:32px;max-width:60%;font-size:clamp(.66rem,1.25vw,.89rem);font-weight:700;background:none;border:0;border-radius:18px;text-align:left;white-space:nowrap;color:#163d2c}
+.forest-map .forest-pin:hover,.forest-map .forest-pin:focus-visible{background:#fff;z-index:2}
+.forest-map .forest-pin[aria-pressed="true"]{background:#123d2b;color:white;z-index:3;box-shadow:0 1px 5px #123d2b30}
+.forest-dot{display:block;width:30px;height:30px;flex:0 0 30px;position:relative;border-radius:50%}
+.forest-dot::after{content:"";position:absolute;inset:7px;border-radius:50%;background:#739c3c;border:2px solid #fff;box-shadow:0 0 0 1px #456b30}
+.forest-pin[aria-pressed="true"] .forest-dot::after{background:#b6d982;box-shadow:0 0 0 2px #fff}
+.forest-map-key{margin:11px 0 5px!important;font-size:.82rem;color:var(--ink);line-height:1.35!important}
+.forest-map-key span{color:#739c3c;font-size:1rem}
+.forest-map-credit{font-size:.71rem;line-height:1.5!important;color:var(--muted);margin:0}
+.forest-region-card{background:white;padding:22px}
+.forest-region-card label{display:block;font-weight:750;color:var(--forest);font-size:.86rem;margin-bottom:8px}
+.forest-region-card select{width:100%;padding:11px;border:1px solid #c3d2c0;border-radius:8px;color:var(--forest);background:#f5f6ef}
+#forest-region-content h3{font-family:Georgia,serif;color:var(--forest);font-size:1.65rem;margin:20px 0 9px}
+#forest-region-content h4{margin:16px 0 8px;color:var(--forest);font-size:.91rem}
+#forest-region-content p{margin:0}
+#forest-region-content ul{padding-left:20px;margin:0}
+#forest-region-content li{margin-bottom:9px}
+#forest-region-content a{white-space:normal;font-size:.84rem}
+.forest-map-note{background:#eef3e9;border-left:3px solid #739c3c;margin-top:20px;padding:14px;border-radius:0 8px 8px 0;font-size:.87rem}
+.forest-map-note strong{color:var(--forest)}
+.forest-map-note p{margin:6px 0 10px;line-height:1.5}
+.forest-map-note a{font-weight:650}
+.forest-landscape-types{margin-top:23px}
+.forest-landscape-types h3{color:var(--forest);margin:0 0 12px}
+.forest-type-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.forest-type-grid article{background:#f5f6ef;border:1px solid var(--line);border-top:3px solid #739c3c;border-radius:10px;padding:15px}
+.forest-type-grid article:nth-child(2){border-top-color:#c7a068}.forest-type-grid article:nth-child(3){border-top-color:#658a75}
+.forest-type-label{color:var(--muted);font-size:.77rem;text-transform:uppercase;font-weight:650;letter-spacing:.06em}
+.forest-type-grid h4{margin:6px 0 8px;color:var(--forest)}
+.forest-type-grid p{margin:0 0 10px;font-size:.88rem;line-height:1.5}
+.forest-type-grid a{font-size:.83rem;font-weight:650}
+@media(max-width:780px){.forest-intro,.forest-explorer{grid-template-columns:1fr}.forest-map{max-width:340px}.forest-map .forest-pin{font-size:.82rem}.forest-type-grid{grid-template-columns:1fr}.forest-region-card{padding:16px}}
+@media(max-width:400px){.forest-map-card{padding:10px}.forest-map .forest-pin{font-size:.72rem;min-height:26px;transform:translate(-12px,-50%)}.forest-dot{width:24px;height:24px;flex-basis:24px}.forest-dot::after{inset:5px}.forest-ocean{font-size:.6rem}}
